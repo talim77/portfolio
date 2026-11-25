@@ -1,0 +1,1209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>YourShopName — 24/7 Plumbing &amp; Rooter Services (Demo Website)</title>
+  <meta name="description" content="Interactive plumbing service demo website for YourShopName in Example City. Explore 24/7 emergency booking, instant cost estimator, coupons, service areas, and contact forms.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body id="top">
+
+  <!-- Interactive Demo Notice Bar -->
+  <div id="demo-bar" class="demo-bar" role="region" aria-label="Demo website notice">
+    <div class="container demo-bar-inner">
+      <div class="demo-bar-left">
+        <span class="demo-tag">Interactive Demo</span>
+        <span>
+          Exploring template for <strong data-bind="shopName">YourShopName</strong> &mdash; every button, form, coupon, and calculator works live.
+        </span>
+      </div>
+      <div class="demo-bar-actions">
+        <button id="open-customize-btn" type="button" class="demo-customize-btn">Customize Brand Preview</button>
+        <button id="dismiss-demo-btn" type="button" class="demo-dismiss-btn" aria-label="Dismiss demo banner">&times;</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Sticky Navigation Header -->
+  <header id="site-header" class="site-header">
+    <div class="container nav-inner">
+      <a class="brand" href="#top" aria-label="YourShopName Home">
+        <span class="brand-icon" aria-hidden="true">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 2.5C12 2.5 6 9.2 6 14a6 6 0 0 0 12 0c0-4.8-6-11.5-6-11.5z"/>
+            <path d="M9.5 14.5a2.5 2.5 0 0 0 2.5 2.5"/>
+          </svg>
+        </span>
+        <span class="brand-text">
+          <span class="brand-name" data-bind="shopName">YourShopName</span>
+          <span class="brand-sub">24/7 Plumbing &amp; Rooter &bull; <span data-bind="city">Example City</span></span>
+        </span>
+      </a>
+
+      <nav class="nav-menu" aria-label="Primary navigation">
+        <a class="nav-link" href="#services">Services</a>
+        <a class="nav-link" href="#offers">Offers</a>
+        <a class="nav-link" href="#estimator">Estimate</a>
+        <a class="nav-link" href="#about">About</a>
+        <a class="nav-link" href="#reviews">Reviews</a>
+        <a class="nav-link" href="#areas">Areas</a>
+        <a class="nav-link" href="#contact">Contact</a>
+      </nav>
+
+      <div class="nav-cta-group">
+        <button type="button" class="btn btn-outline btn-sm js-open-call">
+          Call <span data-bind="phone">(555) 012-3456</span>
+        </button>
+        <button type="button" class="btn btn-primary btn-sm js-open-booking">
+          Book Service
+        </button>
+      </div>
+
+      <button id="mobile-menu-open" type="button" class="mobile-toggle" aria-label="Open navigation menu" aria-expanded="false">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round">
+          <line x1="4" y1="6" x2="20" y2="6"/>
+          <line x1="4" y1="12" x2="20" y2="12"/>
+          <line x1="4" y1="18" x2="20" y2="18"/>
+        </svg>
+      </button>
+    </div>
+  </header>
+
+  <!-- Mobile Navigation Drawer -->
+  <div id="mobile-drawer" class="mobile-drawer" hidden>
+    <div class="mobile-drawer-panel" role="dialog" aria-modal="true" aria-label="Mobile menu">
+      <div class="mobile-drawer-head">
+        <strong class="brand-name" data-bind="shopName">YourShopName</strong>
+        <button id="mobile-menu-close" type="button" class="modal-close" aria-label="Close navigation menu">&times;</button>
+      </div>
+      <div class="mobile-drawer-links">
+        <a href="#services" class="js-drawer-link">Plumbing Services</a>
+        <a href="#offers" class="js-drawer-link">Special Offers &amp; Coupons</a>
+        <a href="#estimator" class="js-drawer-link">Quick Price Estimator</a>
+        <a href="#about" class="js-drawer-link">About <span data-bind="shopName">YourShopName</span></a>
+        <a href="#reviews" class="js-drawer-link">Customer Reviews</a>
+        <a href="#areas" class="js-drawer-link">Service Areas</a>
+        <a href="#faq" class="js-drawer-link">Common Questions</a>
+        <a href="#contact" class="js-drawer-link">Contact Us</a>
+      </div>
+      <div class="mobile-drawer-actions">
+        <button type="button" class="btn btn-outline js-open-call">Call <span data-bind="phone">(555) 012-3456</span></button>
+        <button type="button" class="btn btn-primary js-open-booking">Book Service Online</button>
+      </div>
+    </div>
+  </div>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <div class="live-badge">
+            <span class="pulse-dot" aria-hidden="true"></span>
+            24/7 Live Dispatch Open in <span data-bind="city">Example City</span>
+          </div>
+
+          <h1>
+            Fast, Reliable <span class="highlight">Plumbing &amp; Drain</span> Care When You Need It.
+          </h1>
+
+          <p class="hero-lead">
+            From urgent burst pipes and stubborn drain clogs to tankless water heaters, <strong data-bind="shopName">YourShopName</strong> delivers same-day dispatch, spotless workmanship, and clear upfront flat-rate pricing across <span data-bind="city">Example City</span>.
+          </p>
+
+          <div class="hero-actions">
+            <button type="button" class="btn btn-primary btn-lg js-open-booking">
+              Book Appointment Now
+            </button>
+            <button type="button" class="btn btn-navy btn-lg js-open-emergency">
+              24/7 Emergency Help
+            </button>
+            <a href="#services" class="btn btn-outline btn-lg">
+              Explore Services &darr;
+            </a>
+          </div>
+
+          <ul class="hero-trust-list">
+            <li><span class="check-badge">&#10003;</span> Licensed &amp; Insured (#EX-001234)</li>
+            <li><span class="check-badge">&#10003;</span> Upfront Flat-Rate Estimates</li>
+            <li><span class="check-badge">&#10003;</span> Same-Day Local Trucks</li>
+            <li><span class="check-badge">&#10003;</span> Workmanship Guarantee</li>
+          </ul>
+        </div>
+
+        <div class="hero-right">
+          <div class="hero-photo-card">
+            <img src="assets/hero-plumbing.jpg" alt="Clean modern bathroom sink fixture with clear running water">
+            <div class="hero-photo-overlay">
+              <div>
+                <strong>Clean, Guaranteed Workmanship</strong>
+                <span>Led by <span data-bind="ownerName">YourName</span> &bull; Residential &amp; Commercial</span>
+              </div>
+              <span class="rating-chip">5.0 &#9733; Demo Rated</span>
+            </div>
+          </div>
+
+          <div class="quick-form-card">
+            <div class="quick-form-head">
+              <h2>Request Plumbing Callback</h2>
+              <span class="quick-form-badge">Response in ~15 min</span>
+            </div>
+
+            <form id="hero-request-form" novalidate>
+              <div class="field">
+                <label for="hero-service">What do you need help with?</label>
+                <select id="hero-service" class="select" required>
+                  <option value="Drain Cleaning &amp; Clogs">Drain Cleaning &amp; Clogs</option>
+                  <option value="24/7 Emergency Leak / Burst Pipe">24/7 Emergency Leak / Burst Pipe</option>
+                  <option value="Water Heater Repair or Install">Water Heater Repair or Install</option>
+                  <option value="Electronic Leak Detection">Electronic Leak Detection</option>
+                  <option value="Sewer Camera Inspection">Sewer Camera Inspection</option>
+                  <option value="Fixture, Faucet &amp; Toilet Repair">Fixture, Faucet &amp; Toilet Repair</option>
+                </select>
+              </div>
+
+              <div class="field">
+                <label>Urgency Level</label>
+                <div class="urgency-pills" role="group" aria-label="Select service urgency">
+                  <button type="button" class="urgency-pill is-active" data-urgency="Standard">Standard</button>
+                  <button type="button" class="urgency-pill" data-urgency="Same-Day">Same-Day</button>
+                  <button type="button" class="urgency-pill" data-urgency="Emergency">Emergency</button>
+                </div>
+              </div>
+
+              <div class="form-grid-2">
+                <div class="field">
+                  <label for="hero-name">Your Name</label>
+                  <input id="hero-name" class="input" type="text" placeholder="YourName" required>
+                </div>
+                <div class="field">
+                  <label for="hero-phone">Phone Number</label>
+                  <input id="hero-phone" class="input" type="tel" placeholder="(555) 012-3456" required>
+                </div>
+              </div>
+
+              <button type="submit" class="btn btn-blue" style="width: 100%;">
+                Get Fast Callback &amp; Free Quote &rarr;
+              </button>
+            </form>
+
+            <div id="hero-receipt" class="receipt-box" hidden>
+              <h3>&#10003; Request Logged (Demo Preview)</h3>
+              <p style="margin: 0; font-size: 0.86rem;">
+                Thank you! A technician at <strong data-bind="shopName">YourShopName</strong> has received your simulated callback request.
+              </p>
+              <div id="hero-receipt-meta" class="receipt-meta"></div>
+              <button id="hero-reset-btn" type="button" class="btn btn-outline btn-sm">Submit Another Request</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Trust Stats Strip -->
+    <section class="stats-strip" aria-label="Key service highlights">
+      <div class="container stats-grid">
+        <div class="stat-card">
+          <div class="stat-value">24 / 7</div>
+          <div class="stat-label">Live Phone Answering &mdash; Day &amp; Night</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-value">&lt; 60 Min</div>
+          <div class="stat-label">Target Emergency Arrival in <span data-bind="city">Example City</span></div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-value">Upfront</div>
+          <div class="stat-label">Clear Written Quotes Before Any Work</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-value">100%</div>
+          <div class="stat-label">Clean-Home Booties &amp; Work Warranty</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="section">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="eyebrow">Full-Service Plumbing</span>
+            <h2 class="section-title">Everything Your Home or Business Needs</h2>
+            <p class="section-sub">
+              Filter by category, inspect full service checklists, or book any service directly with <span data-bind="shopName">YourShopName</span>.
+            </p>
+          </div>
+          <button type="button" class="btn btn-soft js-open-booking">Request Custom Job &rarr;</button>
+        </div>
+
+        <div class="filter-bar" role="group" aria-label="Filter plumbing services">
+          <button type="button" class="filter-pill is-active" data-service-filter="all" aria-pressed="true">All Services (6)</button>
+          <button type="button" class="filter-pill" data-service-filter="emergency" aria-pressed="false">Emergency</button>
+          <button type="button" class="filter-pill" data-service-filter="drains" aria-pressed="false">Drains &amp; Sewer</button>
+          <button type="button" class="filter-pill" data-service-filter="heaters" aria-pressed="false">Water Heaters</button>
+          <button type="button" class="filter-pill" data-service-filter="pipes" aria-pressed="false">Pipes &amp; Leaks</button>
+        </div>
+
+        <div id="services-grid" class="services-grid">
+
+          <article class="service-card" data-category="emergency">
+            <div class="service-top">
+              <div class="service-icon is-emergency" aria-hidden="true">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/>
+                </svg>
+              </div>
+              <span class="service-tag">24/7 Priority</span>
+            </div>
+            <h3>24/7 Emergency Plumbing</h3>
+            <p>Immediate water shutoff, burst pipe repair, overflowing toilets, and urgent main line backups day or night.</p>
+            <div class="service-meta">
+              <span>Arrival: 45&ndash;60 min</span>
+              <span>Demo Range: $150&ndash;$450</span>
+            </div>
+            <div class="service-actions">
+              <button type="button" class="btn btn-outline btn-sm js-service-details" data-service-id="emergency">View Details</button>
+              <button type="button" class="btn btn-primary btn-sm js-book-service" data-service-name="24/7 Emergency Leak / Burst Pipe" data-urgency="Emergency">Book Now</button>
+            </div>
+          </article>
+
+          <article class="service-card" data-category="drains">
+            <div class="service-top">
+              <div class="service-icon" aria-hidden="true">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M12 2v6"/>
+                  <path d="M8 8h8"/>
+                  <path d="M10 12v8"/>
+                  <path d="M14 12v8"/>
+                  <circle cx="12" cy="12" r="9"/>
+                </svg>
+              </div>
+              <span class="service-tag">Same-Day</span>
+            </div>
+            <h3>Drain Cleaning &amp; Hydro Jetting</h3>
+            <p>Fast clearing for clogged kitchen sinks, showers, floor drains, and stubborn grease or root blockages.</p>
+            <div class="service-meta">
+              <span>Duration: 45&ndash;90 min</span>
+              <span>Demo Range: $95&ndash;$350</span>
+            </div>
+            <div class="service-actions">
+              <button type="button" class="btn btn-outline btn-sm js-service-details" data-service-id="drains">View Details</button>
+              <button type="button" class="btn btn-blue btn-sm js-book-service" data-service-name="Drain Cleaning &amp; Clogs" data-urgency="Same-Day">Book Now</button>
+            </div>
+          </article>
+
+          <article class="service-card" data-category="heaters">
+            <div class="service-top">
+              <div class="service-icon" aria-hidden="true">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="6" y="3" width="12" height="18" rx="3"/>
+                  <path d="M12 9c1.5 1.8 1.5 3.6 0 5-1.5-1.4-1.5-3.2 0-5z"/>
+                </svg>
+              </div>
+              <span class="service-tag">Tank &amp; Tankless</span>
+            </div>
+            <h3>Water Heater Repair &amp; Install</h3>
+            <p>No hot water diagnostics, thermostat &amp; pilot repair, tank flushing, and high-efficiency tankless upgrades.</p>
+            <div class="service-meta">
+              <span>Duration: 1&ndash;4 hrs</span>
+              <span>Demo Range: $180&ndash;$1,650</span>
+            </div>
+            <div class="service-actions">
+              <button type="button" class="btn btn-outline btn-sm js-service-details" data-service-id="heaters">View Details</button>
+              <button type="button" class="btn btn-blue btn-sm js-book-service" data-service-name="Water Heater Repair or Install" data-urgency="Same-Day">Book Now</button>
+            </div>
+          </article>
+
+          <article class="service-card" data-category="pipes">
+            <div class="service-top">
+              <div class="service-icon" aria-hidden="true">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="11" cy="11" r="7"/>
+                  <path d="m21 21-4.3-4.3"/>
+                  <path d="M11 8v6"/>
+                  <path d="M8 11h6"/>
+                </svg>
+              </div>
+              <span class="service-tag">Non-Invasive</span>
+            </div>
+            <h3>Electronic Leak Detection</h3>
+            <p>Acoustic and thermal sensors locate hidden slab, wall, and underground leaks accurately without guesswork.</p>
+            <div class="service-meta">
+              <span>Duration: 60&ndash;90 min</span>
+              <span>Demo Range: $125&ndash;$325</span>
+            </div>
+            <div class="service-actions">
+              <button type="button" class="btn btn-outline btn-sm js-service-details" data-service-id="leaks">View Details</button>
+              <button type="button" class="btn btn-blue btn-sm js-book-service" data-service-name="Electronic Leak Detection" data-urgency="Same-Day">Book Now</button>
+            </div>
+          </article>
+
+          <article class="service-card" data-category="drains">
+            <div class="service-top">
+              <div class="service-icon" aria-hidden="true">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="2" y="7" width="14" height="10" rx="2"/>
+                  <path d="m16 11 6-3v8l-6-3z"/>
+                </svg>
+              </div>
+              <span class="service-tag">HD Video</span>
+            </div>
+            <h3>Sewer Camera &amp; Main Line Repair</h3>
+            <p>Live fiber-optic pipe camera inspections, root removal, cleanout installs, and trenchless sewer line repair.</p>
+            <div class="service-meta">
+              <span>Duration: 1&ndash;2 hrs</span>
+              <span>Demo Range: $150&ndash;$890</span>
+            </div>
+            <div class="service-actions">
+              <button type="button" class="btn btn-outline btn-sm js-service-details" data-service-id="sewer">View Details</button>
+              <button type="button" class="btn btn-blue btn-sm js-book-service" data-service-name="Sewer Camera Inspection" data-urgency="Standard">Book Now</button>
+            </div>
+          </article>
+
+          <article class="service-card" data-category="pipes">
+            <div class="service-top">
+              <div class="service-icon" aria-hidden="true">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/>
+                </svg>
+              </div>
+              <span class="service-tag">Copper &amp; PEX</span>
+            </div>
+            <h3>Repiping, Fixtures &amp; Gas Lines</h3>
+            <p>Whole-home copper or PEX repiping, faucets, toilets, garbage disposals, pressure valves, and gas lines.</p>
+            <div class="service-meta">
+              <span>Duration: 1&ndash;2 hrs+</span>
+              <span>Demo Range: $135&ndash;$650+</span>
+            </div>
+            <div class="service-actions">
+              <button type="button" class="btn btn-outline btn-sm js-service-details" data-service-id="repiping">View Details</button>
+              <button type="button" class="btn btn-blue btn-sm js-book-service" data-service-name="Fixture, Faucet &amp; Toilet Repair" data-urgency="Standard">Book Now</button>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Special Offers / Coupons Section -->
+    <section id="offers" class="section section-muted">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="eyebrow">Seasonal Specials</span>
+            <h2 class="section-title">Save on Your Next Visit</h2>
+            <p class="section-sub">
+              Click any coupon below to copy its code and automatically apply it to your booking estimate.
+            </p>
+          </div>
+          <span id="active-coupon-status" class="quick-form-badge">No Coupon Applied Yet</span>
+        </div>
+
+        <div class="coupons-grid">
+          <article class="coupon-card" data-coupon-code="DRAIN49">
+            <div class="coupon-amount">
+              <span>Drain Special</span>
+              $49 Clearing
+            </div>
+            <h3>Standard Drain Clearing Visit</h3>
+            <p>Clears one accessible sink, tub, or shower drain with cleanout access in <span data-bind="city">Example City</span>.</p>
+            <div class="coupon-footer">
+              <span class="promo-code">CODE: DRAIN49</span>
+              <button type="button" class="btn btn-blue btn-sm js-claim-coupon" data-code="DRAIN49" data-label="$49 Drain Clearing Special">
+                Claim Offer
+              </button>
+            </div>
+          </article>
+
+          <article class="coupon-card" data-coupon-code="HEATER75">
+            <div class="coupon-amount">
+              <span>Upgrade Savings</span>
+              $75 Off
+            </div>
+            <h3>Water Heater Replacement</h3>
+            <p>Instant savings on any new gas, electric, or tankless water heater installed by <span data-bind="shopName">YourShopName</span>.</p>
+            <div class="coupon-footer">
+              <span class="promo-code">CODE: HEATER75</span>
+              <button type="button" class="btn btn-blue btn-sm js-claim-coupon" data-code="HEATER75" data-label="$75 Off Water Heater Install">
+                Claim Offer
+              </button>
+            </div>
+          </article>
+
+          <article class="coupon-card" data-coupon-code="SAVE50">
+            <div class="coupon-amount">
+              <span>Repair Discount</span>
+              $50 Off
+            </div>
+            <h3>Any Plumbing Repair ($250+)</h3>
+            <p>Valid for pipe repairs, leak detection, valve replacements, or fixture installs. One coupon per visit.</p>
+            <div class="coupon-footer">
+              <span class="promo-code">CODE: SAVE50</span>
+              <button type="button" class="btn btn-blue btn-sm js-claim-coupon" data-code="SAVE50" data-label="$50 Off Repairs Over $250">
+                Claim Offer
+              </button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive Price Estimator Section -->
+    <section id="estimator" class="section">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="eyebrow">Transparent Pricing Demo</span>
+            <h2 class="section-title">Instant Service Cost Estimator</h2>
+            <p class="section-sub">
+              Pick your issue and preferred timing to preview a realistic upfront estimate range before booking.
+            </p>
+          </div>
+        </div>
+
+        <div class="estimator-shell">
+          <div>
+            <p class="estimator-group-label">1. Select Plumbing Issue</p>
+            <div class="estimator-options" role="group" aria-label="Select issue for estimate">
+              <button type="button" class="est-option is-active" data-est-id="drain">
+                <strong>Clogged Drain / Sink</strong>
+                <span>Rooter or hydro clear</span>
+              </button>
+              <button type="button" class="est-option" data-est-id="leak">
+                <strong>Hidden Water / Slab Leak</strong>
+                <span>Acoustic leak detection</span>
+              </button>
+              <button type="button" class="est-option" data-est-id="heater">
+                <strong>Water Heater Repair</strong>
+                <span>No hot water / thermostat</span>
+              </button>
+              <button type="button" class="est-option" data-est-id="sewer">
+                <strong>Sewer Camera Inspection</strong>
+                <span>HD line check &amp; locator</span>
+              </button>
+              <button type="button" class="est-option" data-est-id="fixture">
+                <strong>Toilet / Faucet / Valve</strong>
+                <span>Repair or swap install</span>
+              </button>
+              <button type="button" class="est-option" data-est-id="burst">
+                <strong>Burst Pipe Shutoff &amp; Fix</strong>
+                <span>Urgent pipe stabilization</span>
+              </button>
+            </div>
+
+            <div class="estimator-controls-row">
+              <div class="field" style="margin-bottom: 0;">
+                <label for="est-property">2. Property Type</label>
+                <select id="est-property" class="select">
+                  <option value="Residential">Residential Home</option>
+                  <option value="Commercial">Commercial / Shop</option>
+                </select>
+              </div>
+              <div class="field" style="margin-bottom: 0;">
+                <label for="est-speed">3. Arrival Speed</label>
+                <select id="est-speed" class="select">
+                  <option value="Standard">Scheduled Window</option>
+                  <option value="Same-Day">Same-Day Priority</option>
+                  <option value="Emergency">24/7 Emergency</option>
+                </select>
+              </div>
+            </div>
+          </div>
+
+          <div class="estimator-result">
+            <div>
+              <span class="est-price-label">Demo Estimated Range</span>
+              <div id="est-price-display" class="est-price-range">$95 &ndash; $195</div>
+              <div id="est-summary-text" style="font-size: 0.92rem; color: #cbd5e1;">
+                Includes standard drain snake setup, flow test, and cleanup.
+              </div>
+            </div>
+
+            <div class="est-details">
+              <div class="est-detail-row">
+                <span>Selected Service</span>
+                <strong id="est-out-service">Clogged Drain / Sink</strong>
+              </div>
+              <div class="est-detail-row">
+                <span>Estimated Duration</span>
+                <strong id="est-out-time">45 &ndash; 75 mins</strong>
+              </div>
+              <div class="est-detail-row">
+                <span>Applied Coupon</span>
+                <strong id="est-out-coupon">None (Click Offers above)</strong>
+              </div>
+            </div>
+
+            <div>
+              <button id="est-book-btn" type="button" class="btn btn-primary" style="width: 100%; margin-bottom: 0.65rem;">
+                Lock Estimate &amp; Book This Slot &rarr;
+              </button>
+              <p class="est-note">
+                Demo pricing guide only. Exact written quote is always approved by you before work begins.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section section-muted">
+      <div class="container about-grid">
+        <div class="about-media">
+          <img src="assets/tech-plumber.jpg" alt="Friendly master plumber inspecting copper pipes and water heater">
+          <div class="about-float-badge">
+            <div>
+              <strong><span data-bind="ownerName">YourName</span> &amp; Crew</strong>
+              <span>Master Plumber &bull; <span data-bind="shopName">YourShopName</span></span>
+            </div>
+            <span class="demo-tag" style="background: var(--blue-50); color: var(--blue-700); border-color: var(--blue-100);">Verified Demo</span>
+          </div>
+        </div>
+
+        <div>
+          <span class="eyebrow">Why Choose <span data-bind="shopName">YourShopName</span></span>
+          <h2 class="section-title">Local Craftsmanship Built on Honest Communication</h2>
+          <p class="section-sub" style="margin-bottom: 1rem;">
+            Led by <strong data-bind="ownerName">YourName</strong>, <strong data-bind="shopName">YourShopName</strong> serves families and local businesses across <span data-bind="city">Example City</span> with clean uniforms, fully stocked service vans, and respectful care for your floors and fixtures.
+          </p>
+
+          <div class="pillars-grid">
+            <div class="pillar-item">
+              <strong>No Surprise Billing</strong>
+              <span>Clear flat-rate approval before any wrench turns.</span>
+            </div>
+            <div class="pillar-item">
+              <strong>Live Local Dispatch</strong>
+              <span>Real people answer <span data-bind="phone">(555) 012-3456</span> 24 hours a day.</span>
+            </div>
+            <div class="pillar-item">
+              <strong>Clean Home Guarantee</strong>
+              <span>Protective shoe covers, drop cloths, and spotless cleanup.</span>
+            </div>
+            <div class="pillar-item">
+              <strong>Parts &amp; Labor Warranty</strong>
+              <span>Backed by our standard workmanship guarantee.</span>
+            </div>
+          </div>
+
+          <div class="hero-actions" style="margin-bottom: 0;">
+            <button type="button" class="btn btn-primary js-open-booking">Schedule With <span data-bind="ownerName">YourName</span></button>
+            <button id="open-credentials-btn" type="button" class="btn btn-outline">View Credentials &amp; Warranty</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Customer Reviews Section -->
+    <section id="reviews" class="section">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="eyebrow">Customer Feedback</span>
+            <h2 class="section-title">Trusted Across <span data-bind="city">Example City</span></h2>
+            <p class="section-sub">
+              Read sample client stories or test adding a demo review live on this page.
+            </p>
+          </div>
+          <button id="open-review-modal-btn" type="button" class="btn btn-soft">+ Write a Demo Review</button>
+        </div>
+
+        <div class="filter-bar" role="group" aria-label="Filter customer reviews">
+          <button type="button" class="filter-pill is-active" data-review-filter="all" aria-pressed="true">All Reviews</button>
+          <button type="button" class="filter-pill" data-review-filter="drains" aria-pressed="false">Drains</button>
+          <button type="button" class="filter-pill" data-review-filter="heaters" aria-pressed="false">Water Heaters</button>
+          <button type="button" class="filter-pill" data-review-filter="emergency" aria-pressed="false">Emergency</button>
+        </div>
+
+        <div id="reviews-grid" class="reviews-grid">
+          <article class="review-card" data-review-cat="emergency">
+            <div class="review-stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+            <p class="review-quote">
+              &ldquo;A pipe burst behind our laundry wall late at night. <span data-bind="ownerName">YourName</span> from <span data-bind="shopName">YourShopName</span> arrived in under 45 minutes, shut off the leak, and left everything spotless.&rdquo;
+            </p>
+            <div class="review-author">
+              <div>
+                <strong>Alex M.</strong>
+                <span>Example Heights &bull; Emergency Pipe Repair</span>
+              </div>
+              <span class="service-tag">Verified</span>
+            </div>
+          </article>
+
+          <article class="review-card" data-review-cat="heaters">
+            <div class="review-stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+            <p class="review-quote">
+              &ldquo;Super clear flat-rate quote with zero pressure. They replaced our failing water heater the same afternoon and even honored the online coupon.&rdquo;
+            </p>
+            <div class="review-author">
+              <div>
+                <strong>Jordan P.</strong>
+                <span>Downtown Example &bull; Water Heater</span>
+              </div>
+              <span class="service-tag">Verified</span>
+            </div>
+          </article>
+
+          <article class="review-card" data-review-cat="drains">
+            <div class="review-stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+            <p class="review-quote">
+              &ldquo;We kept getting slow kitchen drains until <span data-bind="shopName">YourShopName</span> ran a quick camera check and cleared the main blockage in one clean visit.&rdquo;
+            </p>
+            <div class="review-author">
+              <div>
+                <strong>Taylor S.</strong>
+                <span>North Example &bull; Drain &amp; Sewer</span>
+              </div>
+              <span class="service-tag">Verified</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Service Areas & Coverage Checker -->
+    <section id="areas" class="section section-muted">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="eyebrow">Local Service Coverage</span>
+            <h2 class="section-title">Serving <span data-bind="city">Example City</span> &amp; Nearby Areas</h2>
+            <p class="section-sub">
+              Click any neighborhood below to inspect live dispatch time, or enter a sample ZIP code to test coverage.
+            </p>
+          </div>
+        </div>
+
+        <div class="areas-shell">
+          <div class="areas-picker">
+            <h3 style="margin: 0; color: var(--navy-900);">Select an Example Neighborhood</h3>
+            <div id="area-pills" class="areas-pills">
+              <button type="button" class="area-pill is-active" data-area="Downtown Example" data-eta="25–35 min" data-trucks="3 vans nearby">Downtown Example</button>
+              <button type="button" class="area-pill" data-area="Example Heights" data-eta="30–45 min" data-trucks="2 vans nearby">Example Heights</button>
+              <button type="button" class="area-pill" data-area="North Example" data-eta="35–50 min" data-trucks="2 vans nearby">North Example</button>
+              <button type="button" class="area-pill" data-area="West Example" data-eta="30–40 min" data-trucks="1 van nearby">West Example</button>
+              <button type="button" class="area-pill" data-area="Example Valley" data-eta="40–55 min" data-trucks="2 vans nearby">Example Valley</button>
+              <button type="button" class="area-pill" data-area="Oakwood Example" data-eta="35–45 min" data-trucks="1 van nearby">Oakwood Example</button>
+            </div>
+
+            <form id="zip-check-form" class="zip-check-form" novalidate>
+              <label for="zip-input" class="sr-only">Enter ZIP code or neighborhood</label>
+              <input id="zip-input" class="input" type="text" placeholder="Enter sample ZIP or town (e.g. 90001)" required>
+              <button type="submit" class="btn btn-navy">Check Availability</button>
+            </form>
+            <div id="zip-feedback" class="zip-feedback" hidden></div>
+          </div>
+
+          <div class="dispatch-card">
+            <div>
+              <span class="eyebrow" style="margin-bottom: 0.25rem;">Live Zone Status</span>
+              <h3 id="area-selected-title" style="margin: 0 0 0.45rem; font-size: 1.35rem; color: var(--navy-900);">Downtown Example</h3>
+              <p style="margin: 0; font-size: 0.9rem; color: var(--slate-600);">
+                Same-day and 24/7 emergency plumbing coverage active with zero extra travel surcharge.
+              </p>
+            </div>
+
+            <div class="dispatch-stats">
+              <div class="dispatch-stat">
+                <span>Avg. Arrival</span>
+                <strong id="area-eta">25&ndash;35 min</strong>
+              </div>
+              <div class="dispatch-stat">
+                <span>Active Fleet</span>
+                <strong id="area-trucks">3 vans nearby</strong>
+              </div>
+            </div>
+
+            <button id="book-area-btn" type="button" class="btn btn-primary" style="width: 100%;">
+              Book Plumber in Downtown Example &rarr;
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section id="faq" class="section">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="eyebrow">Frequently Asked Questions</span>
+            <h2 class="section-title">Quick Answers Before You Book</h2>
+            <p class="section-sub">Clear answers on pricing, arrival times, licensing, and warranties.</p>
+          </div>
+          <button id="faq-toggle-all" type="button" class="btn btn-outline btn-sm">Expand All</button>
+        </div>
+
+        <div id="faq-list" class="faq-list">
+          <div class="faq-item">
+            <button type="button" class="faq-question" aria-expanded="true">
+              <span>Do you provide upfront pricing before starting repairs?</span>
+              <svg class="faq-chevron" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+            </button>
+            <div class="faq-answer">
+              Yes. After inspecting the issue, <span data-bind="shopName">YourShopName</span> provides a clear flat-rate written quote so you know the exact cost before any work begins.
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-question" aria-expanded="false">
+              <span>How quickly can a plumber arrive for an emergency?</span>
+              <svg class="faq-chevron" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+            </button>
+            <div class="faq-answer" hidden>
+              For urgent leaks, burst pipes, or sewer backups across <span data-bind="city">Example City</span>, our on-call vans target arrival within 45 to 60 minutes, 24/7.
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-question" aria-expanded="false">
+              <span>Are your technicians licensed, background-checked, and insured?</span>
+              <svg class="faq-chevron" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+            </button>
+            <div class="faq-answer" hidden>
+              Yes. <span data-bind="ownerName">YourName</span> and every technician carry active licensing, full liability coverage, and undergo thorough background checks.
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-question" aria-expanded="false">
+              <span>Can I apply an online coupon when booking?</span>
+              <svg class="faq-chevron" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+            </button>
+            <div class="faq-answer" hidden>
+              Absolutely! Simply click &ldquo;Claim Offer&rdquo; on any special in the Offers section above and your promo code will attach automatically to your booking request.
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-question" aria-expanded="false">
+              <span>What payment options do you accept?</span>
+              <svg class="faq-chevron" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+            </button>
+            <div class="faq-answer" hidden>
+              We accept major credit/debit cards, contactless payments, checks, and flexible financing options for larger repiping or water heater installations.
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section section-muted">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="eyebrow">Get In Touch</span>
+            <h2 class="section-title">Contact <span data-bind="shopName">YourShopName</span></h2>
+            <p class="section-sub">
+              Test copying contact details, calling dispatch, or sending a general inquiry message below.
+            </p>
+          </div>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-info-card">
+            <div>
+              <h3>Direct Dispatch &amp; Office</h3>
+              <p>Managed by <strong data-bind="ownerName">YourName</strong> &mdash; serving <span data-bind="city">Example City</span> around the clock.</p>
+            </div>
+
+            <div class="contact-detail-list">
+              <div class="contact-detail-row">
+                <div>
+                  <span>24/7 Phone</span>
+                  <strong data-bind="phone">(555) 012-3456</strong>
+                </div>
+                <button type="button" class="copy-mini-btn js-copy-field" data-copy-key="phone">Copy</button>
+              </div>
+
+              <div class="contact-detail-row">
+                <div>
+                  <span>Email</span>
+                  <strong data-bind="email">hello@example.com</strong>
+                </div>
+                <button type="button" class="copy-mini-btn js-copy-field" data-copy-key="email">Copy</button>
+              </div>
+
+              <div class="contact-detail-row">
+                <div>
+                  <span>Office Address</span>
+                  <strong data-bind="address">123 Example Street, Example City</strong>
+                </div>
+                <button type="button" class="copy-mini-btn js-copy-field" data-copy-key="address">Copy</button>
+              </div>
+
+              <div class="contact-detail-row">
+                <div>
+                  <span>Service Hours</span>
+                  <strong>24/7 Emergency &bull; 7am&ndash;9pm Standard</strong>
+                </div>
+                <button type="button" class="copy-mini-btn js-open-booking">Book</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="contact-form-card">
+            <h3 style="margin: 0 0 0.35rem; color: var(--navy-900);">Send a Message</h3>
+            <p style="margin: 0 0 1rem; font-size: 0.9rem; color: var(--slate-600);">
+              Have a question about an estimate or commercial maintenance plan? Send a demo inquiry below.
+            </p>
+
+            <form id="contact-form" novalidate>
+              <div class="form-grid-2">
+                <div class="field">
+                  <label for="contact-name">Your Name</label>
+                  <input id="contact-name" class="input" type="text" placeholder="YourName" required>
+                </div>
+                <div class="field">
+                  <label for="contact-email">Email or Phone</label>
+                  <input id="contact-email" class="input" type="text" placeholder="you@example.com" required>
+                </div>
+              </div>
+
+              <div class="field">
+                <label for="contact-subject">Topic</label>
+                <select id="contact-subject" class="select">
+                  <option value="General Estimate Question">General Estimate Question</option>
+                  <option value="Commercial Plumbing Maintenance">Commercial Plumbing Maintenance</option>
+                  <option value="Water Heater Consultation">Water Heater Consultation</option>
+                  <option value="Feedback on Demo Website">Feedback on Demo Website</option>
+                </select>
+              </div>
+
+              <div class="field">
+                <label for="contact-message">Message</label>
+                <textarea id="contact-message" class="textarea" rows="3" placeholder="Tell us how we can help..." required></textarea>
+              </div>
+
+              <button type="submit" class="btn btn-blue" style="width: 100%;">Send Message &rarr;</button>
+            </form>
+
+            <div id="contact-receipt" class="receipt-box" hidden>
+              <h3>&#10003; Message Received (Demo)</h3>
+              <p id="contact-receipt-text" style="margin: 0 0 0.85rem; font-size: 0.88rem;"></p>
+              <button id="contact-reset-btn" type="button" class="btn btn-outline btn-sm">Send Another Message</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div>
+          <strong style="color: var(--white); font-size: 1.05rem;" data-bind="shopName">YourShopName</strong>
+          <div style="font-size: 0.82rem; color: #94a3b8; margin-top: 0.2rem;">
+            Demo Plumbing Website &bull; Contact: <span data-bind="ownerName">YourName</span> &bull; <span data-bind="address">123 Example Street, Example City</span>
+          </div>
+        </div>
+
+        <nav class="footer-links" aria-label="Footer navigation">
+          <a href="#services">Services</a>
+          <a href="#offers">Offers</a>
+          <a href="#estimator">Estimator</a>
+          <a href="#about">About</a>
+          <a href="#reviews">Reviews</a>
+          <a href="#areas">Areas</a>
+          <a href="#faq">FAQ</a>
+        </nav>
+
+        <button id="back-to-top-btn" type="button" class="btn btn-outline btn-sm" style="background: rgba(255,255,255,0.08); color: #fff; border-color: rgba(255,255,255,0.2);">
+          Back to Top &uarr;
+        </button>
+      </div>
+
+      <div class="footer-bottom">
+        <span>&copy; 2026 <span data-bind="shopName">YourShopName</span>. Interactive Demo Template &mdash; Example City.</span>
+        <span>Placeholder names (YourShopName / YourName / Example) can be customized anytime via &ldquo;Customize Brand Preview&rdquo;.</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Mobile Sticky Quick Actions -->
+  <div class="mobile-sticky-bar" aria-label="Quick actions">
+    <button type="button" class="btn btn-outline js-open-call">Call Dispatch</button>
+    <button type="button" class="btn btn-primary js-open-booking">Book Now</button>
+  </div>
+
+  <!-- ========================================================================
+       INTERACTIVE MODALS
+       ======================================================================== -->
+
+  <!-- 1. Book Service Modal -->
+  <div id="booking-modal" class="modal-backdrop" hidden>
+    <div class="modal-dialog" role="dialog" aria-modal="true" aria-labelledby="booking-modal-title">
+      <div class="modal-head">
+        <div>
+          <span class="eyebrow" style="margin-bottom: 0.2rem;">Online Dispatch</span>
+          <h3 id="booking-modal-title">Book Service with <span data-bind="shopName">YourShopName</span></h3>
+        </div>
+        <button type="button" class="modal-close js-close-modal" aria-label="Close booking dialog">&times;</button>
+      </div>
+
+      <form id="booking-form" novalidate>
+        <div class="form-grid-2">
+          <div class="field">
+            <label for="book-service">Service Needed</label>
+            <select id="book-service" class="select">
+              <option value="Drain Cleaning &amp; Clogs">Drain Cleaning &amp; Clogs</option>
+              <option value="24/7 Emergency Leak / Burst Pipe">24/7 Emergency Leak / Burst Pipe</option>
+              <option value="Water Heater Repair or Install">Water Heater Repair or Install</option>
+              <option value="Electronic Leak Detection">Electronic Leak Detection</option>
+              <option value="Sewer Camera Inspection">Sewer Camera Inspection</option>
+              <option value="Fixture, Faucet &amp; Toilet Repair">Fixture, Faucet &amp; Toilet Repair</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="book-urgency">Priority</label>
+            <select id="book-urgency" class="select">
+              <option value="Standard">Standard Window</option>
+              <option value="Same-Day">Same-Day Service</option>
+              <option value="Emergency">24/7 Emergency (&lt; 60 min)</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="form-grid-2">
+          <div class="field">
+            <label for="book-date">Preferred Date</label>
+            <input id="book-date" class="input" type="date" required>
+          </div>
+          <div class="field">
+            <label for="book-slot">Time Window</label>
+            <select id="book-slot" class="select">
+              <option value="Morning (8 AM - 12 PM)">Morning (8 AM &ndash; 12 PM)</option>
+              <option value="Afternoon (12 PM - 4 PM)">Afternoon (12 PM &ndash; 4 PM)</option>
+              <option value="Evening (4 PM - 8 PM)">Evening (4 PM &ndash; 8 PM)</option>
+              <option value="ASAP Emergency Dispatch">ASAP Emergency Dispatch</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="form-grid-2">
+          <div class="field">
+            <label for="book-name">Full Name</label>
+            <input id="book-name" class="input" type="text" placeholder="YourName" required>
+          </div>
+          <div class="field">
+            <label for="book-phone">Phone Number</label>
+            <input id="book-phone" class="input" type="tel" placeholder="(555) 012-3456" required>
+          </div>
+        </div>
+
+        <div class="form-grid-2">
+          <div class="field">
+            <label for="book-address">Service Area / Street</label>
+            <input id="book-address" class="input" type="text" placeholder="123 Example Street" required>
+          </div>
+          <div class="field">
+            <label for="book-coupon">Promo Code (Optional)</label>
+            <input id="book-coupon" class="input" type="text" placeholder="e.g. DRAIN49">
+          </div>
+        </div>
+
+        <button type="submit" class="btn btn-primary" style="width: 100%; margin-top: 0.35rem;">
+          Confirm Demo Booking &rarr;
+        </button>
+      </form>
+
+      <div id="booking-receipt" class="receipt-box" hidden>
+        <h3>&#10003; Demo Appointment Confirmed</h3>
+        <p style="margin: 0; font-size: 0.88rem;">
+          This is an interactive preview confirmation for <strong data-bind="shopName">YourShopName</strong>.
+        </p>
+        <div id="booking-receipt-meta" class="receipt-meta"></div>
+        <button id="booking-new-btn" type="button" class="btn btn-outline btn-sm">Book Another Demo Slot</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- 2. Service Details Modal -->
+  <div id="service-modal" class="modal-backdrop" hidden>
+    <div class="modal-dialog" role="dialog" aria-modal="true" aria-labelledby="service-modal-title">
+      <div class="modal-head">
+        <div>
+          <span id="service-modal-eyebrow" class="eyebrow" style="margin-bottom: 0.2rem;">Service Overview</span>
+          <h3 id="service-modal-title">Service Title</h3>
+        </div>
+        <button type="button" class="modal-close js-close-modal" aria-label="Close service details">&times;</button>
+      </div>
+      <p id="service-modal-desc" style="margin: 0; color: var(--slate-600);"></p>
+      <ul id="service-modal-list" class="modal-checklist"></ul>
+      <div style="display: flex; justify-content: space-between; align-items: center; gap: 1rem; padding: 0.85rem 1rem; border-radius: 12px; background: var(--slate-50); border: 1px solid var(--slate-200); margin-bottom: 1.1rem;">
+        <div>
+          <span style="display: block; font-size: 0.75rem; color: var(--slate-500); font-weight: 700;">DEMO PRICE GUIDE</span>
+          <strong id="service-modal-price" style="color: var(--navy-900);"></strong>
+        </div>
+        <div style="text-align: right;">
+          <span style="display: block; font-size: 0.75rem; color: var(--slate-500); font-weight: 700;">TYPICAL VISIT</span>
+          <strong id="service-modal-time" style="color: var(--navy-900);"></strong>
+        </div>
+      </div>
+      <button id="service-modal-book-btn" type="button" class="btn btn-primary" style="width: 100%;">Book This Service &rarr;</button>
+    </div>
+  </div>
+
+  <!-- 3. Call Dispatch Modal -->
+  <div id="call-modal" class="modal-backdrop" hidden>
+    <div class="modal-dialog" role="dialog" aria-modal="true" aria-labelledby="call-modal-title">
+      <div class="modal-head">
+        <div>
+          <span class="eyebrow" style="margin-bottom: 0.2rem;">Click-to-Call Demo</span>
+          <h3 id="call-modal-title">Call <span data-bind="shopName">YourShopName</span></h3>
+        </div>
+        <button type="button" class="modal-close js-close-modal" aria-label="Close call dialog">&times;</button>
+      </div>
+      <p style="margin: 0 0 1rem; color: var(--slate-600);">
+        On a live customer site, tapping the phone button dials the shop directly. Since this is a demo preview, you can test dialing, copying the number, or requesting an instant callback.
+      </p>
+      <div style="display: grid; gap: 0.7rem;">
+        <a id="call-tel-link" href="tel:+15550123456" class="btn btn-primary">
+          Dial <span data-bind="phone">(555) 012-3456</span> Now
+        </a>
+        <button type="button" class="btn btn-outline js-copy-field" data-copy-key="phone">
+          Copy Phone Number to Clipboard
+        </button>
+        <button id="call-to-book-btn" type="button" class="btn btn-soft">
+          Prefer Online? Open Booking Form Instead &rarr;
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- 4. Credentials & Warranty Modal -->
+  <div id="credentials-modal" class="modal-backdrop" hidden>
+    <div class="modal-dialog" role="dialog" aria-modal="true" aria-labelledby="credentials-modal-title">
+      <div class="modal-head">
+        <div>
+          <span class="eyebrow" style="margin-bottom: 0.2rem;">Trust &amp; Protection</span>
+          <h3 id="credentials-modal-title">Credentials &amp; Workmanship Guarantee</h3>
+        </div>
+        <button type="button" class="modal-close js-close-modal" aria-label="Close credentials dialog">&times;</button>
+      </div>
+      <ul class="modal-checklist">
+        <li><span class="check-badge">&#10003;</span> Active Contractor License Placeholder (#EX-001234)</li>
+        <li><span class="check-badge">&#10003;</span> General Liability &amp; Property Protection Coverage</li>
+        <li><span class="check-badge">&#10003;</span> Written Upfront Estimate Approved Prior to Repair</li>
+        <li><span class="check-badge">&#10003;</span> Standard Parts &amp; Labor Workmanship Warranty</li>
+        <li><span class="check-badge">&#10003;</span> Supervised by Lead Master Plumber: <strong data-bind="ownerName">YourName</strong></li>
+      </ul>
+      <button type="button" class="btn btn-blue js-close-modal js-open-booking" style="width: 100%;">
+        Book Guaranteed Service &rarr;
+      </button>
+    </div>
+  </div>
+
+  <!-- 5. Write Demo Review Modal -->
+  <div id="review-modal" class="modal-backdrop" hidden>
+    <div class="modal-dialog" role="dialog" aria-modal="true" aria-labelledby="review-modal-title">
+      <div class="modal-head">
+        <div>
+          <span class="eyebrow" style="margin-bottom: 0.2rem;">Interactive Preview</span>
+          <h3 id="review-modal-title">Add a Demo Customer Review</h3>
+        </div>
+        <button type="button" class="modal-close js-close-modal" aria-label="Close review dialog">&times;</button>
+      </div>
+      <form id="review-form" novalidate>
+        <div class="form-grid-2">
+          <div class="field">
+            <label for="rev-name">Reviewer Name</label>
+            <input id="rev-name" class="input" type="text" placeholder="YourName" required>
+          </div>
+          <div class="field">
+            <label for="rev-area">Neighborhood</label>
+            <input id="rev-area" class="input" type="text" placeholder="Example Heights" required>
+          </div>
+        </div>
+        <div class="form-grid-2">
+          <div class="field">
+            <label for="rev-category">Service Category</label>
+            <select id="rev-category" class="select">
+              <option value="drains">Drains &amp; Sewer</option>
+              <option value="heaters">Water Heaters</option>
+              <option value="emergency">Emergency</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="rev-rating">Star Rating</label>
+            <select id="rev-rating" class="select">
+              <option value="5">5 Stars (Excellent)</option>
+              <option value="4">4 Stars (Great)</option>
+            </select>
+          </div>
+        </div>
+        <div class="field">
+          <label for="rev-comment">Review Comment</label>
+          <textarea id="rev-comment" class="textarea" rows="3" placeholder="Share a quick sample review..." required></textarea>
+        </div>
+        <button type="submit" class="btn btn-primary" style="width: 100%;">Publish to Demo Page &rarr;</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- 6. Customize Brand Preview Modal -->
+  <div id="customize-modal" class="modal-backdrop" hidden>
+    <div class="modal-dialog" role="dialog" aria-modal="true" aria-labelledby="customize-modal-title">
+      <div class="modal-head">
+        <div>
+          <span class="eyebrow" style="margin-bottom: 0.2rem;">Client Demo Tool</span>
+          <h3 id="customize-modal-title">Customize Brand Preview</h3>
+        </div>
+        <button type="button" class="modal-close js-close-modal" aria-label="Close customize dialog">&times;</button>
+      </div>
+      <p style="margin: 0 0 1rem; font-size: 0.9rem; color: var(--slate-600);">
+        Want to preview how this site looks with a client&rsquo;s business details? Update the fields below or reset anytime back to the default placeholders (<code>YourShopName</code>, <code>YourName</code>, <code>Example</code>).
+      </p>
+      <form id="customize-form">
+        <div class="form-grid-2">
+          <div class="field">
+            <label for="cust-shop">Shop Name</label>
+            <input id="cust-shop" class="input" type="text" value="YourShopName" required>
+          </div>
+          <div class="field">
+            <label for="cust-owner">Owner / Lead Name</label>
+            <input id="cust-owner" class="input" type="text" value="YourName" required>
+          </div>
+        </div>
+        <div class="form-grid-2">
+          <div class="field">
+            <label for="cust-city">City / Area Name</label>
+            <input id="cust-city" class="input" type="text" value="Example City" required>
+          </div>
+          <div class="field">
+            <label for="cust-phone">Phone Number</label>
+            <input id="cust-phone" class="input" type="text" value="(555) 012-3456" required>
+          </div>
+        </div>
+        <div class="form-grid-2">
+          <div class="field">
+            <label for="cust-email">Email Address</label>
+            <input id="cust-email" class="input" type="email" value="hello@example.com" required>
+          </div>
+          <div class="field">
+            <label for="cust-address">Street Address</label>
+            <input id="cust-address" class="input" type="text" value="123 Example Street, Example City" required>
+          </div>
+        </div>
+        <div style="display: flex; gap: 0.6rem; flex-wrap: wrap;">
+          <button type="submit" class="btn btn-primary" style="flex: 1;">Apply Live Preview</button>
+          <button id="cust-reset-btn" type="button" class="btn btn-outline">Reset Defaults</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="assets/js/app.js"></script>
+</body>
+</html>

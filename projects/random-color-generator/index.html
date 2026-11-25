@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Random Color Generator (JS-Projects) | Talim Ansari</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../assets/css/project-detail.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="back-btn" href="../../index.html">&larr; Back to Main Portfolio</a>
+      <span class="brand-pill">talim77/JS-Projects</span>
+    </div>
+  </header>
+
+  <main class="page-wrap">
+    <section class="hero-card">
+      <span class="eyebrow">JavaScript DOM Practice &bull; Live Interactive Demo</span>
+      <h1>Random Color Generator</h1>
+      <p class="lead">
+        A JavaScript DOM &amp; event-handling mini-project from the <code>JS-Projects</code> repository. Styled with Tailwind CSS, it listens for any keyboard key press or click event to generate random RGB colors in real time.
+      </p>
+
+      <div class="action-row">
+        <a class="btn-primary" href="https://github.com/talim77/JS-Projects" target="_blank" rel="noopener noreferrer">
+          View Code on GitHub &nearr;
+        </a>
+        <a class="btn-secondary" href="../../JavaScript/JS Change bg color.html" target="_blank" rel="noopener noreferrer">
+          Also Try Counter Version &nearr;
+        </a>
+      </div>
+
+      <div class="tech-badges">
+        <span class="tech-badge">HTML5</span>
+        <span class="tech-badge">Tailwind CSS</span>
+        <span class="tech-badge">Vanilla JavaScript</span>
+        <span class="tech-badge">Keyboard &amp; Click Events</span>
+      </div>
+    </section>
+
+    <section id="color-stage" class="interactive-stage" tabindex="0" aria-label="Interactive Random Color Generator Demo">
+      <div class="interactive-card">
+        <h3>Interactive Live Preview</h3>
+        <p class="color-readout" id="rgb-readout">rgb(2, 6, 23) &bull; Click box or press any key</p>
+        <button type="button" class="demo-btn" id="generate-btn">Generate Random Color</button>
+      </div>
+    </section>
+
+    <section class="detail-grid">
+      <article class="panel">
+        <h2>What It Demonstrates</h2>
+        <ul class="feature-list">
+          <li>Document-level <code>keydown</code> and click event listeners updating inline CSS backgrounds dynamically.</li>
+          <li>Random 0&ndash;255 RGB channel generation with smooth CSS transitions.</li>
+          <li>Contrast-aware display feedback inside a centered responsive container.</li>
+        </ul>
+      </article>
+      <article class="panel">
+        <h2>Related Practice Project</h2>
+        <p>
+          Alongside this keypress/click generator in <code>talim77/JS-Projects</code>, the repository portfolio also includes <a href="../../JavaScript/JS Change bg color.html" target="_blank" rel="noopener noreferrer" style="color: #38bdf8;">JS Change bg-color</a> with a live click counter and dynamic contrast switching.
+        </p>
+      </article>
+    </section>
+
+    <p class="footer-note">Built by Talim Ansari &bull; Public Repository: github.com/talim77/JS-Projects</p>
+  </main>
+
+  <script>
+    const stage = document.getElementById("color-stage");
+    const readout = document.getElementById("rgb-readout");
+    const btn = document.getElementById("generate-btn");
+
+    function updateRandomColor() {
+      const r = Math.floor(Math.random() * 256);
+      const g = Math.floor(Math.random() * 256);
+      const b = Math.floor(Math.random() * 256);
+      const color = `rgb(${r}, ${g}, ${b})`;
+      stage.style.backgroundColor = color;
+      readout.textContent = `${color} • Press any key or click again`;
+    }
+
+    stage.addEventListener("click", updateRandomColor);
+    btn.addEventListener("click", (event) => {
+      event.stopPropagation();
+      updateRandomColor();
+    });
+    document.addEventListener("keydown", updateRandomColor);
+  </script>
+</body>
+</html>

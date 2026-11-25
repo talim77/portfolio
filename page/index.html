@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Legacy CSS &amp; JS Portfolio — Talim Ansari</title>
+    <link rel="stylesheet" href="../style.css">
+    <link rel="stylesheet" href="../Go-To-Portfolio.css">
+    <style>
+        .legacy-back-bar {
+            position: relative;
+            z-index: 20;
+            width: 100%;
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            justify-content: space-between;
+            gap: 12px;
+            padding: 12px 24px;
+            background: rgba(15, 23, 42, 0.96);
+            border-bottom: 1px solid rgba(55, 55, 255, 0.45);
+        }
+        .header .sub-menu {
+            opacity: 0;
+            visibility: hidden;
+            pointer-events: none;
+        }
+        .header .menu-items:hover .sub-menu,
+        .header .menu-items:focus-within .sub-menu {
+            opacity: 1;
+            visibility: visible;
+            pointer-events: auto;
+        }
+        .legacy-back-bar span {
+            font-size: 12px;
+            font-weight: 500;
+            color: #cbd5e1;
+            letter-spacing: 0.4px;
+        }
+        .legacy-back-link {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            padding: 7px 14px;
+            border-radius: 999px;
+            background: rgba(55, 55, 255, 0.9);
+            color: #ffffff;
+            text-decoration: none;
+            font-size: 12px;
+            letter-spacing: 0.5px;
+            transition: transform 0.2s ease, background-color 0.2s ease;
+        }
+        .legacy-back-link:hover {
+            transform: translateY(-1px);
+            background: rgba(79, 70, 229, 1);
+        }
+    </style>
+</head>
+<body>
+    <div class="legacy-back-bar">
+        <span>Archive &bull; Original CSS &amp; JS Practice Portfolio (v1)</span>
+        <a class="legacy-back-link" href="../index.html">&larr; Back to Main Portfolio</a>
+    </div>
+
+    <div class="header flex">
+        <ul class="flex">
+            <li class="flex scal menu-items">
+                <a class="scal" href="#css-projects">CSS Projects</a>
+                <ul class="sub-menu">
+                    <li class="flex">
+                        <a class="scal" href="../starbucks.html" target="_blank" rel="noopener noreferrer">Starbucks</a>
+                    </li>
+                    <li class="flex">
+                        <a class="scal" href="../monstercat.html" target="_blank" rel="noopener noreferrer">Monstercat</a>
+                    </li>
+                    <li class="flex">
+                        <a class="scal" href="../stark.html" target="_blank" rel="noopener noreferrer">Stark</a>
+                    </li>
+                </ul>
+            </li>
+            <li class="flex menu-items">
+                <a class="scal" href="#js-projects">JavaScript Projects</a>
+                <ul class="sub-menu">
+                    <li class="flex">
+                        <a class="scal" href="../JavaScript/JS Change bg color.html" target="_blank" rel="noopener noreferrer">Change bg-color</a>
+                    </li>
+                </ul>
+            </li>
+        </ul>
+    </div>
+
+    <div id="css-projects" class="container flex-col">
+        <div class="container flex main-box">
+            <div class="scal box-img">
+                <a href="../starbucks.html" target="_blank" rel="noopener noreferrer">
+                    <div class="project-img flex starbucks">
+                        <img src="../starbusks.png" alt="Starbucks Rewards desktop preview" class="pc">
+                        <img src="../strbk mobile.png" alt="Starbucks Rewards mobile preview" class="mbl">
+                    </div>
+                </a>
+            </div>
+            <div class="left-slide">
+                <div class="title">
+                    <h2>Starbucks Rewards Clone</h2>
+                    <p>Responsive Starbucks Rewards landing page built with pure HTML5, CSS3, and custom media queries over two weeks &mdash; featuring interactive tabs, sticky banners, and a mobile slide-out menu.</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="container ro-rev flex main-box">
+            <div class="scal box-img">
+                <a href="../monstercat.html" target="_blank" rel="noopener noreferrer">
+                    <div class="project-img flex starbucks">
+                        <img src="../monstercat.png" alt="Monstercat desktop preview" class="pc">
+                        <img src="../monstercat mobile.png" alt="Monstercat mobile preview" class="mbl">
+                    </div>
+                </a>
+            </div>
+            <div class="left-slide ryt-slide">
+                <div class="title">
+                    <h2>Monstercat Release Clone</h2>
+                    <p>Dark-themed Monstercat album release page created with Tailwind CSS and custom backdrop-blur styling, outline typography, 12-track release list, and an embedded music video section.</p>
+                </div>
+            </div>
+        </div>
+
+        <div id="js-projects" class="container flex main-box">
+            <div class="scal box-img">
+                <a href="../stark.html" target="_blank" rel="noopener noreferrer">
+                    <div class="project-img flex starbucks">
+                        <img src="../stark-pc.png" alt="Stark desktop preview" class="pc">
+                        <img src="../stark-mbl.png" alt="Stark mobile preview" class="mbl">
+                    </div>
+                </a>
+            </div>
+            <div class="left-slide">
+                <div class="title">
+                    <h2>Stark Library Clone</h2>
+                    <p>Rapid 24-hour responsive recreation of Stark's Accessibility Library using Tailwind CSS &mdash; featuring sidebar search, curated accessibility resource cards, and a clean multi-column footer.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>
