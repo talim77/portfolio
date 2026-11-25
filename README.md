@@ -1,47 +1,39 @@
+# Talim Ansari (`@talim77`) — Developer Portfolio
 
-Transparency!
-This Description create by ChatGPT.
+A central developer portfolio hub hosted on GitHub Pages at **[talim77.github.io/portfolio](https://talim77.github.io/portfolio/)**.
 
+This repository serves as the main index connecting all public web apps, full-stack/PWA projects in separate repositories, interactive demos, UI clones, and the relocated original CSS/JS showcase (`page/index.html`).
 
+---
 
+## Featured Public Projects
 
-1. Files and Technologies:
+### Separate Repository Live Apps
+| Project | Live URL | Source Repo | Stack |
+| :--- | :--- | :--- | :--- |
+| **AudioLab — VocalCut Studio** | [talim77.github.io/audiolab](https://talim77.github.io/audiolab/) | [talim77/audiolab](https://github.com/talim77/audiolab) | React 19, TypeScript, WebGPU/WASM, PWA |
+| **LabPro — Pathology Lab System** | [talim77.github.io/labpro](https://talim77.github.io/labpro/) | [talim77/labpro](https://github.com/talim77/labpro) | HTML5, CSS3, JavaScript, IndexedDB, PWA |
+| **Patna Biriyani — Restaurant PWA** | [talim77.github.io/Resturants](https://talim77.github.io/Resturants/) | [talim77/Resturants](https://github.com/talim77/Resturants) | Tailwind CSS, JavaScript, Cloud Firestore, PWA |
 
-Languages: HTML, CSS
-Frameworks: Tailwind CSS
-Image Formats: jpg, png, svg, webp
+### Hosted Inside This `portfolio` Repository
+| Project | Path in Repo | Description |
+| :--- | :--- | :--- |
+| **Plumbing & Rooter Service Demo** | `projects/plumbing-demo/index.html` | Interactive local service website with estimator, coupons, brand customizer & booking modals |
+| **Starbucks Rewards UI Clone** | `projects/css-starbucks/index.html` | Pure HTML/CSS responsive Starbucks Rewards clone (consolidated from `CSS-Starbucks`) |
+| **Monstercat Release Page Clone** | `monstercat.html` | Dark music release landing page built with Tailwind CSS & backdrop blur |
+| **Stark Accessibility Library Clone** | `stark.html` | 24-hour responsive Tailwind CSS clone of Stark's Accessibility Library |
+| **JS Background Color Changer** | `JavaScript/JS Change bg color.html` | Click-counter RGB generator with auto-contrast text switching |
+| **Random Color Generator (JS)** | `projects/js-projects/index.html` | Keyup/click random RGB color card (consolidated from `JS-Projects`) |
+| **Original CSS & JS Portfolio (v1)** | `page/index.html` | Relocated v1 portfolio showcase with desktop/mobile previews & dropdown nav |
 
+---
 
-This repository serves as my personal portfolio, showcasing my proficiency in HTML, CSS, and Tailwind CSS. The portfolio is designed with a one-page structure, featuring sections for various projects created with these technologies.
-Structure: The main index.html file organizes projects into cards/sections, providing a streamlined exploration of all HTML, CSS, and Tailwind CSS projects. Each project includes a fixed button for easy navigation back to the portfolio page.
+## Key Features
+- **1-Click New-Tab Launch:** Every project card uses an accessible stretched-link layout so clicking anywhere on a card opens the live app/demo in a new tab (`target="_blank"`), while the bottom-right repo pill identifies whether it lives in `portfolio` (`In: portfolio`) or a dedicated repo (`Repo: <name>`).
+- **Category Filters & Live Search:** Filter by *Web Apps & Sites*, *UI Clones*, or *JS, Practice & Archive*, or press `/` to search by project name, repo, or technology.
+- **Preserved Legacy Showcase:** The previous root portfolio page remains intact at [`page/index.html`](page/index.html).
 
+---
 
-2. Tailwind CSS Usage:
-Tailwind CSS has been employed exclusively for styling and layout purposes, contributing to the responsive and modern design of the portfolio and its projects.
-
-
-
-Starbucks Reward Page:
-Development Time: Completed in 2 weeks.
-Details: A project mimicking the Starbucks reward page, showcasing complex styling and responsive design.
-
-
-Monstercat Project:
-Development Time: Completed in 1 week.
-Details: A project inspired by Monstercat, demonstrating the application of HTML, CSS, and Tailwind CSS for an immersive user interface.
-
-
-Stark Project:
-Development Time: Completed in 24 hours.
-Details: A rapid project focused on Stark, exhibiting quick turnaround skills while maintaining a responsive design.
-
-All projects within the portfolio are meticulously crafted to be fully responsive, ensuring a seamless user experience across various devices.
-8. Continuous Practice:
-
-The repository reflects continuous practice and learning in the realms of HTML, CSS, and Tailwind CSS, showcasing evolving skills and creative application.
-This portfolio repository is a testament to my dedication to web development, combining aesthetic design with technical proficiency. Feel free to explore and discover the diverse projects within!
-
-
-
-ye sare changes apne vs code me repo ko access karke kiya hai wahi chek kar rha hu ki
-changes update hua h ki nhi
+## Local Preview
+Serve the repository root with any static HTTP server (such as VS Code Live Server, `npx serve .`, or Node/Python static server) and open `index.html`. See [WALKTHROUGH.md](WALKTHROUGH.md) for architecture details.

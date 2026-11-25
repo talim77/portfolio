@@ -570,22 +570,12 @@ input {
     #180d07;
 }
 
-.scene-pathocare {
-  background: radial-gradient(circle at 22% 25%, rgba(16, 185, 129, 0.28), transparent 55%),
-    radial-gradient(circle at 85% 80%, rgba(56, 189, 248, 0.24), transparent 55%),
-    #061616;
-}
-
 .scene-js-bg {
   background: linear-gradient(135deg, #2e1065 0%, #7c3aed 48%, #db2777 100%);
 }
 
 .scene-js-key {
   background: linear-gradient(135deg, #090d16 0%, #1e293b 45%, #be185d 100%);
-}
-
-.scene-aa {
-  background: linear-gradient(135deg, #111827 0%, #1e293b 100%);
 }
 
 .scene-archive {
@@ -711,8 +701,28 @@ input {
 .card-desc {
   font-size: 0.9rem;
   color: var(--text-muted);
-  margin-bottom: 16px;
+  margin-bottom: 12px;
   flex: 1;
+}
+
+.card-address {
+  font-family: "JetBrains Mono", ui-monospace, monospace;
+  font-size: 0.72rem;
+  color: #7dd3fc;
+  background: rgba(56, 189, 248, 0.08);
+  border: 1px solid rgba(56, 189, 248, 0.22);
+  border-radius: 8px;
+  padding: 5px 9px;
+  margin-bottom: 12px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.card-address.is-external {
+  color: #a7f3d0;
+  background: rgba(16, 185, 129, 0.08);
+  border-color: rgba(52, 211, 153, 0.22);
 }
 
 .card-tags {
@@ -776,6 +786,18 @@ input {
   border-color: var(--cyan);
   color: #ffffff;
   background: rgba(56, 189, 248, 0.14);
+}
+
+.card-repo-link.is-same-repo {
+  border-color: rgba(56, 189, 248, 0.34);
+  color: #bae6fd;
+  background: rgba(56, 189, 248, 0.09);
+}
+
+.card-repo-link.is-separate-repo {
+  border-color: rgba(52, 211, 153, 0.36);
+  color: #a7f3d0;
+  background: rgba(16, 185, 129, 0.1);
 }
 
 /* Empty State */
