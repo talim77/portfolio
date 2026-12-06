@@ -884,22 +884,275 @@ input {
   }
 }
 
-@media (max-width: 680px) {
-  .hero {
-    padding: 36px 0 28px;
+@media (max-width: 768px) {
+  .container {
+    padding: 0 14px;
   }
-  .hero-shell {
-    padding: 26px 20px;
-    border-radius: 22px;
+  .nav-inner {
+    min-height: 58px;
+    gap: 10px;
   }
-  .projects-grid {
-    grid-template-columns: 1fr;
+  .brand {
+    font-size: 0.94rem;
+    gap: 8px;
+  }
+  .brand-mark {
+    width: 30px;
+    height: 30px;
+    border-radius: 9px;
+    font-size: 0.78rem;
   }
   .brand-sub,
   .nav-link.hide-xs {
     display: none;
   }
-  .search-wrap {
+  .nav-links {
+    gap: 6px;
+  }
+  .nav-pill {
+    font-size: 0.76rem;
+    padding: 6px 10px;
+    gap: 4px;
+  }
+  .hero {
+    padding: 24px 0 20px;
+  }
+  .hero-shell {
+    padding: 20px 16px;
+    border-radius: 18px;
+  }
+  .status-badge {
+    font-size: 0.7rem;
+    padding: 5px 10px;
+    margin-bottom: 12px;
+  }
+  .hero h1 {
+    font-size: 1.55rem;
+    line-height: 1.18;
     max-width: none;
+    margin-bottom: 10px;
+  }
+  .hero-desc {
+    font-size: 0.88rem;
+    line-height: 1.55;
+    margin-bottom: 18px;
+  }
+  .hero-actions {
+    gap: 8px;
+    margin-bottom: 20px;
+  }
+  .btn-primary,
+  .btn-outline {
+    padding: 9px 14px;
+    font-size: 0.82rem;
+    border-radius: 10px;
+    gap: 6px;
+  }
+  .stats-row {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 8px;
+    padding-top: 16px;
+  }
+  .stat-item {
+    padding: 9px 11px;
+    border-radius: 11px;
+  }
+  .stat-value {
+    font-size: 1.02rem;
+  }
+  .stat-label {
+    font-size: 0.7rem;
+    line-height: 1.35;
+  }
+  .projects-section {
+    padding: 12px 0 48px;
+  }
+  .section-head {
+    gap: 10px;
+    margin-bottom: 14px;
+  }
+  .section-head h2 {
+    font-size: 1.25rem;
+  }
+  .section-head p {
+    font-size: 0.82rem;
+  }
+  .result-counter {
+    font-size: 0.72rem;
+    padding: 4px 10px;
+  }
+  .toolbar {
+    padding: 10px;
+    gap: 10px;
+    margin-bottom: 18px;
+    border-radius: 14px;
+  }
+  .filter-pills {
+    gap: 6px;
+    width: 100%;
+  }
+  .filter-btn {
+    padding: 6px 11px;
+    font-size: 0.75rem;
+  }
+  .search-wrap {
+    min-width: 0;
+    width: 100%;
+    max-width: none;
+  }
+  .search-input {
+    padding: 8px 12px 8px 34px;
+    font-size: 0.82rem;
+    border-radius: 10px;
+  }
+  .projects-grid {
+    grid-template-columns: 1fr;
+    gap: 14px;
+  }
+  .project-card {
+    border-radius: 16px;
+  }
+  .preview-badge-row {
+    top: 9px;
+    left: 9px;
+    right: 9px;
+  }
+  .badge-kind,
+  .badge-status {
+    font-size: 0.66rem;
+    padding: 3px 8px;
+  }
+  .mock-scene {
+    padding: 36px 12px 10px;
+    gap: 8px;
+  }
+  .mock-card {
+    padding: 8px 10px;
+    gap: 9px;
+    border-radius: 10px;
+  }
+  .mock-icon,
+  .mock-glyph {
+    width: 32px;
+    height: 32px;
+    border-radius: 8px;
+    font-size: 0.95rem;
+  }
+  .mock-title {
+    font-size: 0.78rem;
+  }
+  .mock-sub {
+    font-size: 0.64rem;
+  }
+  .mini-chips span {
+    font-size: 0.62rem;
+    padding: 2px 6px;
+  }
+  .card-body {
+    padding: 15px;
+  }
+  .card-title {
+    font-size: 1rem;
+    margin-bottom: 6px;
+  }
+  .card-desc {
+    font-size: 0.82rem;
+    line-height: 1.5;
+    margin-bottom: 10px;
+  }
+  .card-address {
+    font-size: 0.68rem;
+    padding: 4px 8px;
+    margin-bottom: 10px;
+  }
+  .card-tags {
+    gap: 5px;
+    margin-bottom: 12px;
+  }
+  .tag {
+    font-size: 0.66rem;
+    padding: 3px 7px;
+  }
+  .card-footer {
+    padding-top: 10px;
+    gap: 8px;
+  }
+  .open-cta {
+    font-size: 0.78rem;
+  }
+  .card-repo-link {
+    font-size: 0.72rem;
+    padding: 4px 9px;
+  }
+  .archive-callout {
+    margin-top: 22px;
+    padding: 16px;
+    gap: 12px;
+    border-radius: 16px;
+  }
+  .archive-callout h3 {
+    font-size: 0.98rem;
+  }
+  .archive-callout p {
+    font-size: 0.8rem;
+  }
+  .site-footer {
+    padding: 20px 0;
+  }
+  .footer-inner {
+    font-size: 0.78rem;
+    gap: 10px;
+  }
+  .footer-links {
+    gap: 12px;
+  }
+}
+
+@media (max-width: 480px) {
+  .brand {
+    font-size: 0.88rem;
+  }
+  .nav-pill {
+    font-size: 0.71rem;
+    padding: 5px 9px;
+  }
+  .hero-shell {
+    padding: 18px 14px;
+  }
+  .hero h1 {
+    font-size: 1.38rem;
+  }
+  .hero-desc {
+    font-size: 0.83rem;
+  }
+  .hero-actions {
+    flex-direction: column;
+    align-items: stretch;
+  }
+  .hero-actions .btn-primary,
+  .hero-actions .btn-outline,
+  .archive-callout .btn-outline {
+    width: 100%;
+    justify-content: center;
+    padding: 9px 12px;
+    font-size: 0.8rem;
+    text-align: center;
+  }
+  .filter-pills {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 6px;
+  }
+  .filter-btn {
+    width: 100%;
+    text-align: center;
+    padding: 7px 8px;
+    font-size: 0.72rem;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+  .card-footer {
+    flex-wrap: wrap;
   }
 }
