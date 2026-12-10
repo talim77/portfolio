@@ -1,8 +1,20 @@
 # Talim Ansari (`@talim77`) — Developer Portfolio
 
-A central developer portfolio hub hosted on GitHub Pages at **[talim77.github.io/portfolio](https://talim77.github.io/portfolio/)**.
+Personal portfolio & project showcase hosted on GitHub Pages at **[talim77.github.io/portfolio](https://talim77.github.io/portfolio/)**.
 
-This repository serves as the main index connecting all public web apps, full-stack/PWA projects in separate repositories, interactive demos, UI clones, and the relocated original CSS/JS showcase (`page/index.html`).
+---
+
+## Site Pages
+
+1. **Main Portfolio (`index.html`):**
+   - **Hero & Biodata (`#about`):** Introduction, developer biodata (`Talim Ansari`, Full-Stack Web & PWA Developer, Hindi/English, availability), and core tech stack (`React 19`, `TypeScript`, `JavaScript`, `Tailwind CSS`, `PWA / IndexedDB`, `Firebase`).
+   - **Services (`#services`):** Custom Web Apps & Offline PWAs, Business/Lab & QR Ordering Systems, Responsive Websites & Landing Pages, and Client-Side Media & JS Tools.
+   - **Featured Reference Projects (`#featured`):** Live 2×2 showcase of flagship work (`AudioLab`, `LabPro`, `Patna Biriyani`, `Plumbing & Rooter Service Demo`).
+   - **All Projects Quick Links (`#all-projects`):** Compact clickable links to all 10 public projects plus direct navigation to `projects/index.html`.
+2. **All Projects Directory (`projects/index.html`):**
+   - Full 10-card filterable & searchable directory (`Web Apps & Sites`, `UI Clones`, `JS & Archive`) with preview cards, brief details, live addresses, and repo pills (`Repo: <name>` vs `In: portfolio`).
+3. **Relocated Legacy Showcase (`page/index.html`):**
+   - Preserves the original v1 CSS/JS practice portfolio page.
 
 ---
 
@@ -28,12 +40,5 @@ This repository serves as the main index connecting all public web apps, full-st
 
 ---
 
-## Key Features
-- **1-Click New-Tab Launch:** Every project card uses an accessible stretched-link layout so clicking anywhere on a card opens the live app/demo in a new tab (`target="_blank"`), while the bottom-right repo pill identifies whether it lives in `portfolio` (`In: portfolio`) or a dedicated repo (`Repo: <name>`).
-- **Category Filters & Live Search:** Filter by *Web Apps & Sites*, *UI Clones*, or *JS, Practice & Archive*, or press `/` to search by project name, repo, or technology.
-- **Preserved Legacy Showcase:** The previous root portfolio page remains intact at [`page/index.html`](page/index.html).
-
----
-
 ## Local Preview
-Serve the repository root with any static HTTP server (such as VS Code Live Server, `npx serve .`, or Node/Python static server) and open `index.html`. See [WALKTHROUGH.md](WALKTHROUGH.md) for architecture details.
+Serve the repository root with any static HTTP server and open `index.html`. See [WALKTHROUGH.md](WALKTHROUGH.md) for layout and component architecture.

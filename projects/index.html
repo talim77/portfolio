@@ -1,0 +1,530 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>All Projects Directory — Talim Ansari (@talim77)</title>
+  <meta name="description" content="Complete directory of all 10 public projects by Talim Ansari (@talim77): live PWAs, interactive web demos, UI clones, and JavaScript experiments.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/css/portfolio.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a class="brand" href="../index.html">
+        <span class="brand-mark">TA</span>
+        <span>Talim Ansari <span class="brand-sub">@talim77</span></span>
+      </a>
+
+      <nav class="nav-links" aria-label="Directory Navigation">
+        <a class="nav-pill" href="../index.html">&larr; About &amp; Services</a>
+        <a class="nav-pill" href="../page/index.html" target="_blank" rel="noopener noreferrer">
+          Legacy v1 &nearr;
+        </a>
+        <a class="nav-pill" href="https://github.com/talim77" target="_blank" rel="noopener noreferrer">
+          GitHub &nearr;
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="container">
+        <div class="hero-shell">
+          <div class="status-badge">
+            <span class="status-dot" aria-hidden="true"></span>
+            Complete Public Project Directory (Old &amp; New)
+          </div>
+
+          <h1>
+            <span class="gradient-text">All 10 Projects</span> &amp; Live Links
+          </h1>
+
+          <p class="hero-desc">
+            Every card below shows brief details, its live address, and whether it is hosted inside this <code>portfolio</code> repo or in its own repository. Click any card to open the project in a new tab.
+          </p>
+
+          <div class="hero-actions">
+            <a class="btn-primary" href="../index.html">&larr; Back to Biodata &amp; Services</a>
+            <a class="btn-outline" href="../page/index.html" target="_blank" rel="noopener noreferrer">
+              Open Old CSS Portfolio (page/index.html) &nearr;
+            </a>
+            <a class="btn-outline" href="https://github.com/talim77?tab=repositories" target="_blank" rel="noopener noreferrer">
+              Public GitHub Repos &nearr;
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects" class="projects-section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <h2>Browse &amp; Filter All Projects</h2>
+            <p>Click anywhere on a card to launch it in a new tab, or click the bottom-right pill to inspect its GitHub source.</p>
+          </div>
+          <span id="project-count" class="result-counter" aria-live="polite">Showing 10 of 10 projects</span>
+        </div>
+
+        <div class="toolbar">
+          <div class="filter-pills" role="group" aria-label="Project categories">
+            <button type="button" class="filter-btn is-active" data-filter="all" aria-pressed="true">All Projects (10)</button>
+            <button type="button" class="filter-btn" data-filter="major" aria-pressed="false">Web Apps &amp; Sites (4)</button>
+            <button type="button" class="filter-btn" data-filter="clones" aria-pressed="false">UI Clones (3)</button>
+            <button type="button" class="filter-btn" data-filter="practice" aria-pressed="false">JS &amp; Archive (3)</button>
+          </div>
+
+          <div class="search-wrap">
+            <span class="search-icon" aria-hidden="true">&#128269;</span>
+            <input
+              id="project-search"
+              class="search-input"
+              type="search"
+              placeholder="Search projects, repo or tech (press /)..."
+              aria-label="Search projects"
+            >
+          </div>
+        </div>
+
+        <div class="projects-grid">
+
+          <!-- 1. AudioLab -->
+          <article class="project-card" data-category="major" data-search="audiolab vocalcut studio ai vocal separator mp3 editor pwa react typescript webgpu demucs audio separate repo">
+            <div class="card-preview">
+              <div class="preview-badge-row">
+                <span class="badge-kind">Repo: audiolab</span>
+                <span class="badge-status">Live PWA</span>
+              </div>
+              <div class="mock-scene scene-audiolab">
+                <div class="mock-card">
+                  <img class="mock-icon" src="../assets/icons/audiolab.svg" alt="AudioLab logo">
+                  <div class="mock-meta">
+                    <div class="mock-title">VocalCutAI Studio</div>
+                    <div class="mock-sub">Meta HTDemucs &bull; WebGPU / WASM</div>
+                  </div>
+                </div>
+                <div class="wave-bars" aria-hidden="true">
+                  <span style="height: 35%"></span>
+                  <span style="height: 75%"></span>
+                  <span style="height: 95%"></span>
+                  <span style="height: 55%"></span>
+                  <span style="height: 85%"></span>
+                  <span style="height: 45%"></span>
+                  <span style="height: 90%"></span>
+                  <span style="height: 60%"></span>
+                  <span style="height: 30%"></span>
+                </div>
+              </div>
+            </div>
+            <div class="card-body">
+              <h3 class="card-title">
+                <a class="card-primary-link" href="https://talim77.github.io/audiolab/" target="_blank" rel="noopener noreferrer">
+                  AudioLab &mdash; VocalCut Studio
+                </a>
+              </h3>
+              <p class="card-desc">
+                Privacy-first client-side AI Vocal Separator &amp; MP3 Studio PWA. Isolates vocals/instrumentals via Meta HTDemucs or DSP karaoke filter, extracts video audio, trims/merges waveforms, and exports 320kbps MP3 or WAV locally.
+              </p>
+              <div class="card-address is-external">https://talim77.github.io/audiolab/</div>
+              <div class="card-tags">
+                <span class="tag">React 19</span>
+                <span class="tag">TypeScript</span>
+                <span class="tag">WebGPU / WASM</span>
+                <span class="tag">PWA</span>
+              </div>
+              <div class="card-footer">
+                <span class="open-cta">Open Live App &nearr;</span>
+                <a class="card-repo-link is-separate-repo" href="https://github.com/talim77/audiolab" target="_blank" rel="noopener noreferrer">Repo: audiolab &nearr;</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 2. LabPro -->
+          <article class="project-card" data-category="major" data-search="labpro pathology lab management system offline indexeddb patients reports a4 print referral commission separate repo">
+            <div class="card-preview">
+              <div class="preview-badge-row">
+                <span class="badge-kind">Repo: labpro</span>
+                <span class="badge-status">Live WebApp</span>
+              </div>
+              <div class="mock-scene scene-labpro">
+                <div class="mock-card">
+                  <img class="mock-icon" src="../assets/icons/labpro.svg" alt="LabPro logo">
+                  <div class="mock-meta">
+                    <div class="mock-title">LabPro LIS Dashboard</div>
+                    <div class="mock-sub">100% Offline IndexedDB &bull; Zero Server</div>
+                  </div>
+                </div>
+                <div class="mini-chips" aria-hidden="true">
+                  <span>50+ Tests</span>
+                  <span>A4 Dual Print</span>
+                  <span>Commission %</span>
+                  <span>Admin PIN</span>
+                </div>
+              </div>
+            </div>
+            <div class="card-body">
+              <h3 class="card-title">
+                <a class="card-primary-link" href="https://talim77.github.io/labpro/" target="_blank" rel="noopener noreferrer">
+                  LabPro &mdash; Pathology Lab System
+                </a>
+              </h3>
+              <p class="card-desc">
+                100% offline Pathology Lab Management WebApp running directly in the browser. Features patient billing, 50+ pre-configured diagnostic tests, doctor commission tracking, dual A4 report print modes, and 1-click JSON backup.
+              </p>
+              <div class="card-address is-external">https://talim77.github.io/labpro/</div>
+              <div class="card-tags">
+                <span class="tag">JavaScript</span>
+                <span class="tag">IndexedDB</span>
+                <span class="tag">A4 Print</span>
+                <span class="tag">PWA</span>
+              </div>
+              <div class="card-footer">
+                <span class="open-cta">Open Live App &nearr;</span>
+                <a class="card-repo-link is-separate-repo" href="https://github.com/talim77/labpro" target="_blank" rel="noopener noreferrer">Repo: labpro &nearr;</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 3. Patna Biriyani -->
+          <article class="project-card" data-category="major" data-search="patna biriyani apna restaurant resturants qr menu dine in ordering firebase firestore pwa admin separate repo">
+            <div class="card-preview">
+              <div class="preview-badge-row">
+                <span class="badge-kind">Repo: Resturants</span>
+                <span class="badge-status">Live PWA</span>
+              </div>
+              <div class="mock-scene scene-resto">
+                <div class="mock-card">
+                  <img class="mock-icon" src="../assets/icons/patna-biriyani.png" alt="Patna Biriyani icon">
+                  <div class="mock-meta">
+                    <div class="mock-title">Patna Biriyani &bull; Table QR</div>
+                    <div class="mock-sub">Mobile Ordering + Live Admin Sync</div>
+                  </div>
+                </div>
+                <div class="mini-chips" aria-hidden="true">
+                  <span>+ ADD Stepper</span>
+                  <span>05:00 Timer</span>
+                  <span>Firestore Chime</span>
+                </div>
+              </div>
+            </div>
+            <div class="card-body">
+              <h3 class="card-title">
+                <a class="card-primary-link" href="https://talim77.github.io/Resturants/" target="_blank" rel="noopener noreferrer">
+                  Patna Biriyani &mdash; Restaurant PWA
+                </a>
+              </h3>
+              <p class="card-desc">
+                Mobile-first dine-in QR menu &amp; table ordering web app paired with an installable Resto Admin portal. Includes Veg/Non-Veg menu cards, bottom-sheet cart, 5-minute countdown, and real-time Cloud Firestore kitchen alerts.
+              </p>
+              <div class="card-address is-external">https://talim77.github.io/Resturants/</div>
+              <div class="card-tags">
+                <span class="tag">Tailwind CSS</span>
+                <span class="tag">JavaScript</span>
+                <span class="tag">Firestore</span>
+                <span class="tag">PWA</span>
+              </div>
+              <div class="card-footer">
+                <span class="open-cta">Open Live App &nearr;</span>
+                <a class="card-repo-link is-separate-repo" href="https://github.com/talim77/Resturants" target="_blank" rel="noopener noreferrer">Repo: Resturants &nearr;</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 4. Plumbing & Rooter Service Demo -->
+          <article class="project-card" data-category="major" data-search="plumbing rooter service demo website estimator coupons booking modal area checker faq portfolio">
+            <div class="card-preview">
+              <div class="preview-badge-row">
+                <span class="badge-kind">In: portfolio</span>
+                <span class="badge-status">Live Demo</span>
+              </div>
+              <img class="preview-photo" src="plumbing-demo/assets/hero-plumbing.jpg" alt="Plumbing &amp; Rooter demo website preview" loading="lazy">
+            </div>
+            <div class="card-body">
+              <h3 class="card-title">
+                <a class="card-primary-link" href="plumbing-demo/index.html" target="_blank" rel="noopener noreferrer">
+                  Plumbing &amp; Rooter Service Demo
+                </a>
+              </h3>
+              <p class="card-desc">
+                Interactive multi-section local business demo template featuring live brand customization, cost estimator, claimable discount coupons, booking/call/review modals, service area checker, and FAQ accordion.
+              </p>
+              <div class="card-address">portfolio/projects/plumbing-demo/</div>
+              <div class="card-tags">
+                <span class="tag">HTML5</span>
+                <span class="tag">CSS3</span>
+                <span class="tag">Vanilla JS</span>
+                <span class="tag">Interactive UI</span>
+              </div>
+              <div class="card-footer">
+                <span class="open-cta">Open Live Demo &nearr;</span>
+                <a class="card-repo-link is-same-repo" href="https://github.com/talim77/portfolio/tree/main/projects/plumbing-demo" target="_blank" rel="noopener noreferrer">In: portfolio &nearr;</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 5. Starbucks Rewards Clone -->
+          <article class="project-card" data-category="clones" data-search="starbucks rewards css html clone responsive pure css media queries portfolio css-starbucks">
+            <div class="card-preview">
+              <div class="preview-badge-row">
+                <span class="badge-kind">In: portfolio</span>
+                <span class="badge-status">Live Page</span>
+              </div>
+              <img class="preview-photo" src="../starbusks.png" alt="Starbucks Rewards clone preview" loading="lazy">
+            </div>
+            <div class="card-body">
+              <h3 class="card-title">
+                <a class="card-primary-link" href="css-starbucks/index.html" target="_blank" rel="noopener noreferrer">
+                  Starbucks Rewards UI Clone
+                </a>
+              </h3>
+              <p class="card-desc">
+                Responsive replica of the Starbucks Rewards page crafted in 2 weeks using pure HTML5 and CSS3 without any UI framework &mdash; complete with reward tier tabs, sticky promo header, and slide-out mobile drawer.
+              </p>
+              <div class="card-address">portfolio/projects/css-starbucks/</div>
+              <div class="card-tags">
+                <span class="tag">HTML5</span>
+                <span class="tag">Pure CSS3</span>
+                <span class="tag">Media Queries</span>
+              </div>
+              <div class="card-footer">
+                <span class="open-cta">Open Clone Page &nearr;</span>
+                <a class="card-repo-link is-same-repo" href="https://github.com/talim77/portfolio/tree/main/projects/css-starbucks" target="_blank" rel="noopener noreferrer">In: portfolio &nearr;</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 6. Monstercat Clone -->
+          <article class="project-card" data-category="clones" data-search="monstercat music album release tailwind css clone responsive dark ui portfolio">
+            <div class="card-preview">
+              <div class="preview-badge-row">
+                <span class="badge-kind">In: portfolio</span>
+                <span class="badge-status">Live Page</span>
+              </div>
+              <img class="preview-photo" src="../monstercat.png" alt="Monstercat clone preview" loading="lazy">
+            </div>
+            <div class="card-body">
+              <h3 class="card-title">
+                <a class="card-primary-link" href="../monstercat.html" target="_blank" rel="noopener noreferrer">
+                  Monstercat Release Page Clone
+                </a>
+              </h3>
+              <p class="card-desc">
+                Dark music album release landing page inspired by Monstercat, built in 1 week with Tailwind CSS &mdash; featuring backdrop-blur hero art, stroked Montserrat typography, a 12-track list, and embedded YouTube player.
+              </p>
+              <div class="card-address">portfolio/monstercat.html</div>
+              <div class="card-tags">
+                <span class="tag">HTML5</span>
+                <span class="tag">Tailwind CSS</span>
+                <span class="tag">Custom CSS</span>
+              </div>
+              <div class="card-footer">
+                <span class="open-cta">Open Clone Page &nearr;</span>
+                <a class="card-repo-link is-same-repo" href="https://github.com/talim77/portfolio/blob/main/monstercat.html" target="_blank" rel="noopener noreferrer">In: portfolio &nearr;</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 7. Stark Clone -->
+          <article class="project-card" data-category="clones" data-search="stark accessibility library tailwind css ui clone responsive 24 hours portfolio">
+            <div class="card-preview">
+              <div class="preview-badge-row">
+                <span class="badge-kind">In: portfolio</span>
+                <span class="badge-status">Live Page</span>
+              </div>
+              <img class="preview-photo" src="../stark-pc.png" alt="Stark Library clone preview" loading="lazy">
+            </div>
+            <div class="card-body">
+              <h3 class="card-title">
+                <a class="card-primary-link" href="../stark.html" target="_blank" rel="noopener noreferrer">
+                  Stark Accessibility Library Clone
+                </a>
+              </h3>
+              <p class="card-desc">
+                Rapid 24-hour responsive recreation of Stark&rsquo;s Accessibility Library built with Tailwind CSS &mdash; featuring sidebar category search, curated accessibility card grids, newsletter CTA, and responsive multi-column footer.
+              </p>
+              <div class="card-address">portfolio/stark.html</div>
+              <div class="card-tags">
+                <span class="tag">HTML5</span>
+                <span class="tag">Tailwind CSS</span>
+                <span class="tag">24h Sprint</span>
+              </div>
+              <div class="card-footer">
+                <span class="open-cta">Open Clone Page &nearr;</span>
+                <a class="card-repo-link is-same-repo" href="https://github.com/talim77/portfolio/blob/main/stark.html" target="_blank" rel="noopener noreferrer">In: portfolio &nearr;</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 8. JS Change BG Color -->
+          <article class="project-card" data-category="practice" data-search="js background color changer rgb dom counter javascript practice portfolio">
+            <div class="card-preview">
+              <div class="preview-badge-row">
+                <span class="badge-kind">In: portfolio</span>
+                <span class="badge-status">Live Demo</span>
+              </div>
+              <div class="mock-scene scene-js-bg">
+                <div class="mock-card">
+                  <div class="mock-glyph" style="color: #f472b6;">&#127912;</div>
+                  <div class="mock-meta">
+                    <div class="mock-title">Background Color Changer</div>
+                    <div class="mock-sub">RGB(124, 58, 237) &bull; Click Counter</div>
+                  </div>
+                </div>
+                <div class="mini-chips" aria-hidden="true">
+                  <span>Auto Contrast</span>
+                  <span>DOM Events</span>
+                </div>
+              </div>
+            </div>
+            <div class="card-body">
+              <h3 class="card-title">
+                <a class="card-primary-link" href="../JavaScript/JS Change bg color.html" target="_blank" rel="noopener noreferrer">
+                  JS Background Color Changer
+                </a>
+              </h3>
+              <p class="card-desc">
+                Interactive JavaScript DOM mini-project that generates random RGB background colors on every click, updates a live change counter, prints the RGB value, and adapts text contrast automatically for dark colors.
+              </p>
+              <div class="card-address">portfolio/JavaScript/JS Change bg color.html</div>
+              <div class="card-tags">
+                <span class="tag">HTML5</span>
+                <span class="tag">CSS3</span>
+                <span class="tag">Vanilla JS</span>
+              </div>
+              <div class="card-footer">
+                <span class="open-cta">Open Live Demo &nearr;</span>
+                <a class="card-repo-link is-same-repo" href="https://github.com/talim77/portfolio/blob/main/JavaScript/JS%20Change%20bg%20color.html" target="_blank" rel="noopener noreferrer">In: portfolio &nearr;</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 9. Random Color Generator -->
+          <article class="project-card" data-category="practice" data-search="random color generator js projects keyup click tailwind javascript portfolio">
+            <div class="card-preview">
+              <div class="preview-badge-row">
+                <span class="badge-kind">In: portfolio</span>
+                <span class="badge-status">Live Demo</span>
+              </div>
+              <div class="mock-scene scene-js-key">
+                <div class="mock-card">
+                  <div class="mock-glyph" style="color: #38bdf8;">&#9000;</div>
+                  <div class="mock-meta">
+                    <div class="mock-title">Random Color Generator</div>
+                    <div class="mock-sub">Press Any Key or Click Anywhere</div>
+                  </div>
+                </div>
+                <div class="mini-chips" aria-hidden="true">
+                  <span>keyup Listener</span>
+                  <span>Tailwind UI</span>
+                </div>
+              </div>
+            </div>
+            <div class="card-body">
+              <h3 class="card-title">
+                <a class="card-primary-link" href="js-projects/index.html" target="_blank" rel="noopener noreferrer">
+                  Random Color Generator (JS)
+                </a>
+              </h3>
+              <p class="card-desc">
+                Event-driven JavaScript color generator moved into <code>portfolio</code> from <code>JS-Projects</code>. Reacts to any keyboard press or mouse click to color the centered Tailwind card stage dynamically.
+              </p>
+              <div class="card-address">portfolio/projects/js-projects/</div>
+              <div class="card-tags">
+                <span class="tag">HTML5</span>
+                <span class="tag">Tailwind CSS</span>
+                <span class="tag">JS Events</span>
+              </div>
+              <div class="card-footer">
+                <span class="open-cta">Open Live Demo &nearr;</span>
+                <a class="card-repo-link is-same-repo" href="https://github.com/talim77/portfolio/tree/main/projects/js-projects" target="_blank" rel="noopener noreferrer">In: portfolio &nearr;</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 10. Original CSS Portfolio Archive -->
+          <article class="project-card" data-category="practice" data-search="old legacy portfolio page index.html archive css projects showcase">
+            <div class="card-preview">
+              <div class="preview-badge-row">
+                <span class="badge-kind">In: portfolio</span>
+                <span class="badge-status is-archive">page/index.html</span>
+              </div>
+              <div class="mock-scene scene-archive">
+                <div class="mock-card">
+                  <div class="mock-glyph" style="color: #818cf8;">v1</div>
+                  <div class="mock-meta">
+                    <div class="mock-title">Original CSS Portfolio</div>
+                    <div class="mock-sub">Relocated to /page/index.html</div>
+                  </div>
+                </div>
+                <div class="mini-chips" aria-hidden="true">
+                  <span>Starbucks</span>
+                  <span>Monstercat</span>
+                  <span>Stark</span>
+                  <span>JS Bg</span>
+                </div>
+              </div>
+            </div>
+            <div class="card-body">
+              <h3 class="card-title">
+                <a class="card-primary-link" href="../page/index.html" target="_blank" rel="noopener noreferrer">
+                  Original CSS &amp; JS Portfolio (v1)
+                </a>
+              </h3>
+              <p class="card-desc">
+                The previous main portfolio page moved intact to <code>page/index.html</code> inside this repository &mdash; preserving its original blue-glow navbar, CSS dropdown menu, and desktop/mobile preview showcase.
+              </p>
+              <div class="card-address">portfolio/page/index.html</div>
+              <div class="card-tags">
+                <span class="tag">HTML5</span>
+                <span class="tag">CSS3</span>
+                <span class="tag">Legacy Showcase</span>
+              </div>
+              <div class="card-footer">
+                <span class="open-cta">Open v1 Archive &nearr;</span>
+                <a class="card-repo-link is-same-repo" href="https://github.com/talim77/portfolio/tree/main/page" target="_blank" rel="noopener noreferrer">In: portfolio &nearr;</a>
+              </div>
+            </div>
+          </article>
+
+        </div>
+
+        <div id="empty-state" class="empty-state" hidden>
+          <h3>No matching projects found</h3>
+          <p>Try clearing your search term or switching back to All Projects.</p>
+          <button id="reset-filters" type="button" class="filter-btn is-active">Reset Filters</button>
+        </div>
+
+        <aside class="archive-callout">
+          <div>
+            <h3>Want to go back to my profile &amp; services?</h3>
+            <p>
+              Return to the main page for my biodata, technical skills, services overview, and top featured reference work.
+            </p>
+          </div>
+          <a class="btn-outline" href="../index.html">
+            &larr; Back to Main Portfolio
+          </a>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>&copy; 2026 Talim Ansari (@talim77) &bull; All Public Projects Directory</span>
+      <div class="footer-links">
+        <a href="../index.html">Biodata &amp; Services</a>
+        <a href="../page/index.html" target="_blank" rel="noopener noreferrer">Legacy Portfolio (page/index.html)</a>
+        <a href="https://github.com/talim77" target="_blank" rel="noopener noreferrer">GitHub Profile</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../assets/js/portfolio.js"></script>
+</body>
+</html>

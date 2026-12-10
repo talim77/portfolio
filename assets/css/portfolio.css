@@ -877,16 +877,435 @@ input {
   color: var(--cyan);
 }
 
+/* Home Page Sections: Biodata, Services, Reference Projects & Bottom Directory */
+.section-block {
+  padding: 24px 0 44px;
+}
+
+.section-kicker {
+  display: inline-block;
+  font-family: "JetBrains Mono", ui-monospace, monospace;
+  font-size: 0.74rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--cyan);
+  margin-bottom: 6px;
+}
+
+.biodata-grid {
+  display: grid;
+  grid-template-columns: 1.05fr 1.15fr;
+  gap: 22px;
+}
+
+.bio-card,
+.skills-card,
+.service-card,
+.directory-shell {
+  min-width: 0;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  padding: 26px;
+  backdrop-filter: blur(12px);
+}
+
+.bio-header {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding-bottom: 18px;
+  margin-bottom: 18px;
+  border-bottom: 1px solid rgba(148, 163, 184, 0.14);
+}
+
+.bio-avatar {
+  width: 54px;
+  height: 54px;
+  border-radius: 16px;
+  display: grid;
+  place-items: center;
+  font-family: "JetBrains Mono", ui-monospace, monospace;
+  font-size: 1.15rem;
+  font-weight: 800;
+  color: #06101f;
+  background: linear-gradient(135deg, var(--cyan), var(--indigo));
+  box-shadow: 0 10px 26px rgba(56, 189, 248, 0.25);
+  flex-shrink: 0;
+}
+
+.bio-header h3 {
+  font-size: 1.22rem;
+  font-weight: 800;
+  line-height: 1.2;
+}
+
+.bio-role {
+  font-size: 0.88rem;
+  color: var(--cyan);
+  font-weight: 600;
+  margin-top: 2px;
+}
+
+.bio-list {
+  display: grid;
+  gap: 11px;
+}
+
+.bio-row {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 14px;
+  padding: 9px 12px;
+  border-radius: 11px;
+  background: rgba(7, 11, 20, 0.56);
+  border: 1px solid rgba(148, 163, 184, 0.1);
+}
+
+.bio-key {
+  font-size: 0.82rem;
+  color: var(--text-muted);
+  font-weight: 600;
+  flex-shrink: 0;
+}
+
+.bio-val {
+  font-size: 0.86rem;
+  color: var(--text);
+  font-weight: 600;
+  text-align: right;
+}
+
+.bio-val a {
+  color: var(--cyan);
+  text-decoration: none;
+}
+
+.bio-val a:hover {
+  text-decoration: underline;
+}
+
+.skills-card h3 {
+  font-size: 1.16rem;
+  font-weight: 700;
+  margin-bottom: 6px;
+}
+
+.skills-lead {
+  font-size: 0.88rem;
+  color: var(--text-muted);
+  margin-bottom: 18px;
+}
+
+.skill-groups {
+  display: grid;
+  gap: 15px;
+}
+
+.skill-group-title {
+  font-family: "JetBrains Mono", ui-monospace, monospace;
+  font-size: 0.75rem;
+  color: #a5b4fc;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  margin-bottom: 8px;
+}
+
+.skill-pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 7px;
+}
+
+.skill-pill {
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: var(--text-soft);
+  padding: 5px 11px;
+  border-radius: 9px;
+  background: rgba(7, 11, 20, 0.72);
+  border: 1px solid rgba(148, 163, 184, 0.16);
+}
+
+/* Services Grid */
+.services-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.service-card {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  transition: transform 0.24s ease, border-color 0.24s ease;
+}
+
+.service-card:hover {
+  transform: translateY(-3px);
+  border-color: var(--border-strong);
+}
+
+.service-top {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.service-icon {
+  width: 42px;
+  height: 42px;
+  border-radius: 12px;
+  display: grid;
+  place-items: center;
+  font-size: 1.2rem;
+  background: rgba(56, 189, 248, 0.12);
+  border: 1px solid rgba(56, 189, 248, 0.28);
+  flex-shrink: 0;
+}
+
+.service-card h3 {
+  font-size: 1.08rem;
+  font-weight: 700;
+  line-height: 1.25;
+}
+
+.service-card p {
+  font-size: 0.9rem;
+  color: var(--text-muted);
+  flex: 1;
+}
+
+.service-ref {
+  font-family: "JetBrains Mono", ui-monospace, monospace;
+  font-size: 0.74rem;
+  color: #a7f3d0;
+  background: rgba(16, 185, 129, 0.08);
+  border: 1px solid rgba(52, 211, 153, 0.22);
+  border-radius: 8px;
+  padding: 6px 10px;
+}
+
+/* Reference Projects 2x2 Grid */
+.reference-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 22px;
+}
+
+/* Bottom All-Projects Quick Links & Page CTA */
+.directory-shell {
+  background: linear-gradient(155deg, rgba(15, 23, 42, 0.85), rgba(8, 13, 26, 0.92));
+}
+
+.directory-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  margin-bottom: 20px;
+}
+
+.directory-head h2 {
+  font-size: clamp(1.35rem, 2.8vw, 1.8rem);
+  font-weight: 800;
+}
+
+.directory-head p {
+  color: var(--text-muted);
+  font-size: 0.92rem;
+  margin-top: 3px;
+}
+
+.quick-links-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+  margin-bottom: 22px;
+}
+
+.quick-card {
+  min-width: 0;
+  width: 100%;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 13px 15px;
+  border-radius: 14px;
+  text-decoration: none;
+  background: rgba(7, 11, 20, 0.7);
+  border: 1px solid var(--border);
+  transition: transform 0.2s ease, border-color 0.2s ease, background-color 0.2s ease;
+}
+
+.quick-card:hover {
+  transform: translateY(-2px);
+  border-color: var(--border-strong);
+  background: rgba(20, 30, 52, 0.9);
+}
+
+.quick-card-info {
+  min-width: 0;
+  flex: 1;
+}
+
+.quick-card-title {
+  font-size: 0.94rem;
+  font-weight: 700;
+  color: #ffffff;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.quick-card-sub {
+  font-family: "JetBrains Mono", ui-monospace, monospace;
+  font-size: 0.72rem;
+  color: var(--text-muted);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  margin-top: 2px;
+}
+
+.quick-badge {
+  flex-shrink: 0;
+  font-size: 0.72rem;
+  font-weight: 700;
+  padding: 4px 9px;
+  border-radius: 999px;
+  border: 1px solid rgba(56, 189, 248, 0.34);
+  color: #bae6fd;
+  background: rgba(56, 189, 248, 0.09);
+}
+
+.quick-badge.is-separate {
+  border-color: rgba(52, 211, 153, 0.36);
+  color: #a7f3d0;
+  background: rgba(16, 185, 129, 0.1);
+}
+
+.directory-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding-top: 18px;
+  border-top: 1px solid rgba(148, 163, 184, 0.14);
+}
+
+.directory-note {
+  font-size: 0.86rem;
+  color: var(--text-muted);
+}
+
 /* Responsive Breakpoints */
 @media (max-width: 1024px) {
   .projects-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .biodata-grid {
+    grid-template-columns: 1fr;
   }
 }
 
 @media (max-width: 768px) {
   .container {
     padding: 0 14px;
+  }
+  .section-block {
+    padding: 14px 0 26px;
+  }
+  .bio-card,
+  .skills-card,
+  .service-card,
+  .directory-shell {
+    padding: 16px;
+    border-radius: 16px;
+  }
+  .bio-avatar {
+    width: 44px;
+    height: 44px;
+    border-radius: 12px;
+    font-size: 0.98rem;
+  }
+  .bio-header {
+    padding-bottom: 12px;
+    margin-bottom: 12px;
+  }
+  .bio-header h3 {
+    font-size: 1.05rem;
+  }
+  .bio-role {
+    font-size: 0.8rem;
+  }
+  .bio-row {
+    padding: 7px 10px;
+    gap: 8px;
+  }
+  .bio-key,
+  .bio-val {
+    font-size: 0.76rem;
+  }
+  .skills-card h3 {
+    font-size: 1.02rem;
+  }
+  .skills-lead {
+    font-size: 0.8rem;
+    margin-bottom: 12px;
+  }
+  .skill-pill {
+    font-size: 0.71rem;
+    padding: 4px 9px;
+  }
+  .services-grid,
+  .reference-grid,
+  .quick-links-grid {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+  .service-icon {
+    width: 36px;
+    height: 36px;
+    border-radius: 10px;
+    font-size: 1rem;
+  }
+  .service-card h3 {
+    font-size: 0.96rem;
+  }
+  .service-card p {
+    font-size: 0.82rem;
+  }
+  .service-ref {
+    font-size: 0.68rem;
+    padding: 5px 8px;
+  }
+  .quick-card {
+    padding: 11px 12px;
+    border-radius: 12px;
+  }
+  .quick-card-title {
+    font-size: 0.86rem;
+  }
+  .quick-card-sub {
+    font-size: 0.68rem;
+  }
+  .quick-badge {
+    font-size: 0.66rem;
+    padding: 3px 8px;
+  }
+  .directory-head h2 {
+    font-size: 1.22rem;
+  }
+  .directory-head p,
+  .directory-note {
+    font-size: 0.8rem;
   }
   .nav-inner {
     min-height: 58px;
@@ -1131,12 +1550,21 @@ input {
   }
   .hero-actions .btn-primary,
   .hero-actions .btn-outline,
-  .archive-callout .btn-outline {
+  .archive-callout .btn-outline,
+  .directory-actions .btn-primary,
+  .directory-actions .btn-outline {
     width: 100%;
     justify-content: center;
     padding: 9px 12px;
     font-size: 0.8rem;
     text-align: center;
+  }
+  .bio-row {
+    flex-direction: column;
+    gap: 2px;
+  }
+  .bio-val {
+    text-align: left;
   }
   .filter-pills {
     display: grid;
