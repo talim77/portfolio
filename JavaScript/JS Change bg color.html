@@ -3,6 +3,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; object-src 'none'; base-uri 'self';">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
     <title>JS Practice</title>
 
     <style>
@@ -51,37 +53,6 @@
 <!-- >---------------------------------------< -->
 <!-- >---------------------------------------< -->
 
-    <!-- <script src="app.js" > </script> -->
-    
-    <script>
-        console.log("My first DOM project");
-
-        let colorChanged = document.querySelector("h1"); // for inner content change
-        let Rgb = document.querySelector(".rgbV"); // for RGB value display
-        let btn = document.querySelector("#btn"); 
-
-        let counter = "0"
-        btn.addEventListener ("click", function () {
-            counter++;
-
-            let r = Math.floor(Math.random() * 255);
-            let g = Math.floor(Math.random() * 255);
-            let b = Math.floor(Math.random() * 255);
-            let rgb = [r, g, b];
-
-            colorChanged.textContent = `Background color changed ${counter} times`; // Changing title
-            document.body.style.backgroundColor = `rgb(${rgb})`; // changing BG-Color 
-            Rgb.textContent = `RGB : ${rgb}`; // changing RGB value
-            
-            // bg-color is dark then change the content color white for batter visible
-            if (rgb[0] < 100 || rgb[1] < 100 || rgb[2] < 100) {
-                colorChanged.style.color = "white";
-                Rgb.style.color = "white";
-            }else{
-                colorChanged.style.color = "black";
-                Rgb.style.color = "black";
-            }
-        });
-    </script>
+    <script src="bg-color.js"></script>
 </body>
 </html>

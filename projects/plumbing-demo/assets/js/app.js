@@ -179,6 +179,19 @@
     }, 3200);
   }
 
+  function renderMetaLines(container, rows) {
+    if (!container) return;
+    container.textContent = "";
+    rows.forEach(([label, value]) => {
+      const row = document.createElement("div");
+      const strong = document.createElement("strong");
+      strong.textContent = `${label}:`;
+      row.appendChild(strong);
+      row.appendChild(document.createTextNode(` ${value}`));
+      container.appendChild(row);
+    });
+  }
+
   async function copyText(text, label) {
     try {
       if (navigator.clipboard && window.isSecureContext) {
@@ -453,14 +466,14 @@
       const coupon = document.getElementById("book-coupon").value.trim().toUpperCase();
       const ticket = `DEMO-${Math.floor(1000 + Math.random() * 9000)}`;
 
-      bookingReceiptMeta.innerHTML = `
-        <div><strong>Reference ID:</strong> ${ticket}</div>
-        <div><strong>Customer:</strong> ${name} (${phone})</div>
-        <div><strong>Service:</strong> ${service} (${urgency})</div>
-        <div><strong>Schedule:</strong> ${date} &bull; ${slot}</div>
-        <div><strong>Location:</strong> ${address}</div>
-        <div><strong>Promo Code:</strong> ${coupon || "None"}</div>
-      `;
+      renderMetaLines(bookingReceiptMeta, [
+        ["Reference ID", ticket],
+        ["Customer", `${name} (${phone})`],
+        ["Service", `${service} (${urgency})`],
+        ["Schedule", `${date} • ${slot}`],
+        ["Location", address],
+        ["Promo Code", coupon || "None"],
+      ]);
 
       bookingForm.hidden = true;
       bookingReceipt.hidden = false;
@@ -507,12 +520,12 @@
       }
 
       const ticket = `CB-${Math.floor(1000 + Math.random() * 9000)}`;
-      heroReceiptMeta.innerHTML = `
-        <div><strong>Ticket:</strong> ${ticket}</div>
-        <div><strong>Name:</strong> ${name} (${phone})</div>
-        <div><strong>Issue:</strong> ${service}</div>
-        <div><strong>Priority:</strong> ${heroUrgency}</div>
-      `;
+      renderMetaLines(heroReceiptMeta, [
+        ["Ticket", ticket],
+        ["Name", `${name} (${phone})`],
+        ["Issue", service],
+        ["Priority", heroUrgency],
+      ]);
       heroForm.hidden = true;
       heroReceipt.hidden = false;
       showToast(`Callback request ${ticket} logged!`);
@@ -574,9 +587,16 @@
       document.getElementById("service-modal-time").textContent = info.time;
 
       const listEl = document.getElementById("service-modal-list");
-      listEl.innerHTML = info.checklist
-        .map((item) => `<li><span class="check-badge">&#10003;</span> ${item}</li>`)
-        .join("");
+      listEl.textContent = "";
+      info.checklist.forEach((item) => {
+        const li = document.createElement("li");
+        const badge = document.createElement("span");
+        badge.className = "check-badge";
+        badge.textContent = "✓";
+        li.appendChild(badge);
+        li.appendChild(document.createTextNode(` ${item}`));
+        listEl.appendChild(li);
+      });
 
       openModal("service-modal");
     });
@@ -742,7 +762,8 @@
       const name = document.getElementById("rev-name").value.trim();
       const area = document.getElementById("rev-area").value.trim();
       const cat = document.getElementById("rev-category").value;
-      const rating = Number(document.getElementById("rev-rating").value) || 5;
+      const rawRating = Number(document.getElementById("rev-rating").value);
+      const rating = Number.isFinite(rawRating) ? Math.min(5, Math.max(1, Math.round(rawRating))) : 5;
       const comment = document.getElementById("rev-comment").value.trim();
 
       if (!name || !area || !comment) {
@@ -750,7 +771,7 @@
         return;
       }
 
-      const stars = "&#9733;".repeat(rating) + "&#9734;".repeat(5 - rating);
+      const stars = "★".repeat(rating) + "☆".repeat(5 - rating);
       const card = document.createElement("article");
       card.className = "review-card";
       card.setAttribute("data-review-cat", cat);
@@ -768,7 +789,7 @@
       const starsDiv = document.createElement("div");
       starsDiv.className = "review-stars";
       starsDiv.setAttribute("aria-label", `${rating} out of 5 stars`);
-      starsDiv.innerHTML = stars;
+      starsDiv.textContent = stars;
 
       const authorDiv = document.createElement("div");
       authorDiv.className = "review-author";

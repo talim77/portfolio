@@ -3,6 +3,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://cdn.tailwindcss.com; style-src 'self' 'unsafe-inline'; img-src 'self' data:; object-src 'none'; base-uri 'self';">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
     <title>Random color Generator</title>
 
     <script src="https://cdn.tailwindcss.com"></script>
@@ -18,7 +20,7 @@
         </div>
     </div>
 
-    <div class="stiki flex" onclick="event.stopPropagation()">
+    <div class="stiki flex">
         <a href="../../index.html">
             <button>Go To<br>Portfolio</button>
         </a>

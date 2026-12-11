@@ -2,6 +2,7 @@
 
 const changColor = document.querySelector('#box');
 const anyEventFire = document.querySelector('body');
+const backLinkWrapper = document.querySelector('.stiki');
 
 let randomColor = () => {
     let rgb = [];
@@ -12,14 +13,23 @@ let randomColor = () => {
 
     rgb.push(red, green, blue);
 
-    changColor.style.backgroundColor = `rgb(${rgb})`;
+    if (changColor) {
+        changColor.style.backgroundColor = `rgb(${rgb})`;
+    }
 };
 
+if (backLinkWrapper) {
+    backLinkWrapper.addEventListener('click', (event) => {
+        event.stopPropagation();
+    });
+}
 
-anyEventFire.addEventListener('keyup', () => {
-    randomColor();
-});
+if (anyEventFire) {
+    anyEventFire.addEventListener('keyup', () => {
+        randomColor();
+    });
 
-anyEventFire.addEventListener('click', () => {
-    randomColor();
-});
+    anyEventFire.addEventListener('click', () => {
+        randomColor();
+    });
+}

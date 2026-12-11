@@ -3,6 +3,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://kit.fontawesome.com https://cdn.tailwindcss.com; style-src 'self' 'unsafe-inline' https://ka-f.fontawesome.com; font-src 'self' https://ka-f.fontawesome.com; img-src 'self' data:; connect-src 'self' https://ka-f.fontawesome.com; object-src 'none'; base-uri 'self';">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
     <title>Stark</title>
 
     <script src="https://kit.fontawesome.com/d61117123c.js" crossorigin="anonymous"></script>
@@ -12,21 +14,7 @@
 
 
     <!-- Costume breakPoitns -->
-    <script>
-        tailwind.config = {
-            theme: {
-                extend: {
-                    screens:{
-                        sm: '768px',
-                        md: '841px'
-                    },
-                    colors: {
-                        clifford: '#da373d',
-                    }
-                }
-            }
-        }
-    </script>
+    <script src="assets/js/tailwind-stark.js"></script>
 
 </head>
 <body class=" flex flex-col items-center *:text-[#10284b]  ">
